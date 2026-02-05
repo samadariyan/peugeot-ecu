@@ -5235,22 +5235,22 @@
 		)
 	)
 	(junction
-		(at 229.87 62.23)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0538c131-701b-4b16-9819-afb909549e99")
-	)
-	(junction
-		(at 180.975 64.77)
+		(at 177.165 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2575b634-8cfc-47be-bae4-4fc088350603")
 	)
 	(junction
-		(at 148.59 79.375)
+		(at 144.78 79.375)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3a2b7950-6e64-4f9b-bd54-d02e036e2c60")
+	)
+	(junction
+		(at 203.835 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3bf514ce-5cf5-4e85-bac4-4a7cc70d3142")
 	)
 	(junction
 		(at 123.825 87.63)
@@ -5259,46 +5259,46 @@
 		(uuid "3c6eeed3-9ddc-49a2-97c8-c4e50c223cde")
 	)
 	(junction
-		(at 229.87 59.69)
+		(at 203.835 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4591a8ac-3ac1-4b69-9002-f0f4eed1de81")
+		(uuid "4a287955-ebed-464c-8c7a-625355f43127")
 	)
 	(junction
-		(at 229.87 64.77)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5c276caa-7ec3-45e5-a4bf-559652fb72ed")
-	)
-	(junction
-		(at 229.87 128.27)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6010eb70-8e6f-476c-87e9-a2cc2ce9c920")
-	)
-	(junction
-		(at 210.82 100.33)
+		(at 196.215 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "63686a1f-9504-46be-ae7e-7df5d2c165ae")
 	)
 	(junction
-		(at 83.82 74.93)
+		(at 93.98 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "66cb614b-d466-4f23-aedd-00b2bce75b19")
 	)
 	(junction
-		(at 83.82 100.33)
+		(at 203.835 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6dbf6d66-a152-4ffe-869e-e9aeb0461ab2")
+	)
+	(junction
+		(at 93.98 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "745729c8-a193-4c10-a5ea-a9364309722a")
 	)
 	(junction
-		(at 229.87 57.15)
+		(at 203.835 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7c13d161-ae79-42cf-b905-76dba2ae582b")
+		(uuid "8a758079-aa94-47bc-b0da-b12be5e00612")
+	)
+	(junction
+		(at 203.835 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "90f4e397-285a-426f-9af4-76e7613334b2")
 	)
 	(junction
 		(at 123.825 100.33)
@@ -5307,13 +5307,7 @@
 		(uuid "91b19cb1-7122-4526-8ae0-b0143600dcac")
 	)
 	(junction
-		(at 229.87 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9344607e-aa6a-4ee7-a091-d7d3b360a876")
-	)
-	(junction
-		(at 92.075 100.33)
+		(at 102.235 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a6566bd3-b0fa-46fc-b70f-ee4068f1cf2d")
@@ -5325,354 +5319,370 @@
 		(uuid "bd33dafe-c162-418a-b8a6-148deb3c8d8f")
 	)
 	(junction
-		(at 176.53 89.535)
+		(at 172.72 89.535)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "db80c70a-d877-492d-93e0-f96d71533955")
 	)
+	(junction
+		(at 203.835 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f6024f82-8340-4bfb-b5df-ef02c0a4b478")
+	)
 	(no_connect
-		(at 83.82 36.83)
+		(at 93.98 36.83)
 		(uuid "051df180-124a-4226-976d-4b5c937e211a")
 	)
 	(no_connect
-		(at 83.82 82.55)
+		(at 93.98 82.55)
 		(uuid "053e2408-abb0-40b3-a0ea-6bc409433b06")
 	)
 	(no_connect
-		(at 83.82 113.03)
+		(at 93.98 113.03)
 		(uuid "0bbde227-e064-43a3-a7fa-f011c819e68b")
 	)
 	(no_connect
-		(at 229.87 44.45)
+		(at 203.835 44.45)
 		(uuid "187a2d01-786b-48e6-93df-3c69b6ed3c21")
 	)
 	(no_connect
-		(at 229.87 87.63)
+		(at 203.835 87.63)
 		(uuid "1ac7df49-d724-4937-87b3-7130c67a7b5f")
 	)
 	(no_connect
-		(at 229.87 115.57)
+		(at 203.835 115.57)
 		(uuid "1d25dd32-b356-4533-94bf-dc7c3b914a26")
 	)
 	(no_connect
-		(at 83.82 52.07)
+		(at 93.98 52.07)
 		(uuid "1e10d2ed-0aca-40b9-a09b-1fe5e4ce9064")
 	)
 	(no_connect
-		(at 83.82 87.63)
+		(at 93.98 87.63)
 		(uuid "1ee17882-49c3-4c76-b2dd-abedcac85690")
 	)
 	(no_connect
-		(at 83.82 130.81)
+		(at 93.98 130.81)
 		(uuid "1fd30e49-7a68-4238-9afb-e241e9c56b7d")
 	)
 	(no_connect
-		(at 83.82 135.89)
+		(at 93.98 135.89)
 		(uuid "2a15dc57-e7b8-4b33-a9c0-fea23f1f6f79")
 	)
 	(no_connect
-		(at 83.82 54.61)
+		(at 93.98 54.61)
 		(uuid "30a7be51-2f5b-4591-80b9-733f0a9a3950")
 	)
 	(no_connect
-		(at 229.87 125.73)
+		(at 203.835 125.73)
 		(uuid "31c80fd1-ff81-4364-9fb3-3dd678bfc3fd")
 	)
 	(no_connect
-		(at 83.82 125.73)
+		(at 93.98 125.73)
 		(uuid "32fa78a5-566b-401f-a1a9-8e2dcd84d652")
 	)
 	(no_connect
-		(at 229.87 130.81)
+		(at 203.835 130.81)
 		(uuid "333bee16-b2d2-4d67-99cf-b9db8da3d319")
 	)
 	(no_connect
-		(at 229.87 72.39)
+		(at 203.835 72.39)
 		(uuid "34df3a44-f60b-476b-a2e0-cc2b707e5950")
 	)
 	(no_connect
-		(at 83.82 39.37)
+		(at 93.98 39.37)
 		(uuid "34e8dfd1-bc2b-4d07-9b71-05df50206331")
 	)
 	(no_connect
-		(at 229.87 92.71)
+		(at 203.835 92.71)
 		(uuid "38955736-88b2-471e-9682-aaf37b7c7a86")
 	)
 	(no_connect
-		(at 83.82 77.47)
+		(at 93.98 77.47)
 		(uuid "393217a0-2870-4a34-9c16-197dce27eab0")
 	)
 	(no_connect
-		(at 229.87 118.11)
+		(at 203.835 118.11)
 		(uuid "3a0baf19-c8af-4532-bc5d-8c9a0865183a")
 	)
 	(no_connect
-		(at 229.87 102.87)
+		(at 203.835 102.87)
 		(uuid "3d962298-e36c-4314-bb4e-17ab2c4ddda2")
 	)
 	(no_connect
-		(at 229.87 140.97)
+		(at 203.835 140.97)
 		(uuid "4077995d-dbf1-47c4-8902-da7e98a73238")
 	)
 	(no_connect
-		(at 229.87 34.29)
+		(at 203.835 34.29)
 		(uuid "48afd353-1318-4738-a814-1b4f704793cc")
 	)
 	(no_connect
-		(at 83.82 80.01)
+		(at 93.98 80.01)
 		(uuid "49e02605-08e0-421f-adc8-8f418ae15ff7")
 	)
 	(no_connect
-		(at 83.82 143.51)
+		(at 93.98 143.51)
 		(uuid "4faf6136-bc03-471e-907f-ac9f46f65977")
 	)
 	(no_connect
-		(at 83.82 44.45)
+		(at 93.98 44.45)
 		(uuid "53e116c7-63fe-462e-a67b-093c895ec3fe")
 	)
 	(no_connect
-		(at 83.82 72.39)
+		(at 93.98 72.39)
 		(uuid "57235024-0808-496c-a842-ac2257292689")
 	)
 	(no_connect
-		(at 229.87 39.37)
+		(at 203.835 39.37)
 		(uuid "5da0619d-34a9-4258-8b18-6123ecfd8e90")
 	)
 	(no_connect
-		(at 229.87 36.83)
+		(at 203.835 36.83)
 		(uuid "5e945358-49f5-492c-852c-c3a934f4ef64")
 	)
 	(no_connect
-		(at 229.87 80.01)
+		(at 203.835 80.01)
 		(uuid "5ee473f6-d437-4106-84b9-ba77e4197bc6")
 	)
 	(no_connect
-		(at 229.87 52.07)
+		(at 203.835 52.07)
 		(uuid "5fdb9321-cd15-47ba-87e0-efc494a30736")
 	)
 	(no_connect
-		(at 229.87 41.91)
+		(at 203.835 41.91)
 		(uuid "6337d50e-2691-4a04-8461-58860fee16b0")
 	)
 	(no_connect
-		(at 229.87 31.75)
+		(at 203.835 31.75)
 		(uuid "666e3e8d-0c64-4d5a-8e2f-ae8b427a53bf")
 	)
 	(no_connect
-		(at 83.82 59.69)
+		(at 93.98 59.69)
 		(uuid "69393204-a39f-4f7f-809d-a11bdfede095")
 	)
 	(no_connect
-		(at 83.82 69.85)
+		(at 93.98 69.85)
 		(uuid "6ba4d17b-e372-44d3-9469-861486b9c69a")
 	)
 	(no_connect
-		(at 83.82 120.65)
+		(at 93.98 120.65)
 		(uuid "6ca32a78-9d2c-4f15-b62a-ed6b3b7cb157")
 	)
 	(no_connect
-		(at 229.87 110.49)
+		(at 203.835 110.49)
 		(uuid "6cd2a86f-7bf7-40e9-95c1-5e1bfadf63a4")
 	)
 	(no_connect
-		(at 83.82 95.25)
+		(at 93.98 95.25)
 		(uuid "7352244b-de58-4508-8f10-8d3f51e14242")
 	)
 	(no_connect
-		(at 83.82 102.87)
+		(at 93.98 102.87)
 		(uuid "740ff9a8-e21a-401d-9fa5-b67270fe4871")
 	)
 	(no_connect
-		(at 229.87 74.93)
+		(at 203.835 74.93)
 		(uuid "7b5178db-c208-4564-81d1-904acbec4521")
 	)
 	(no_connect
-		(at 83.82 64.77)
+		(at 93.98 64.77)
 		(uuid "7c209181-8211-47d2-910c-847716caadb7")
 	)
 	(no_connect
-		(at 83.82 41.91)
+		(at 93.98 41.91)
 		(uuid "7c6f7244-174e-4c19-bf75-7d2fbb117dc5")
 	)
 	(no_connect
-		(at 83.82 34.29)
+		(at 93.98 34.29)
 		(uuid "81a35d3d-0bb1-4141-bc50-0d72dcec2741")
 	)
 	(no_connect
-		(at 229.87 77.47)
+		(at 203.835 77.47)
 		(uuid "823e729b-b151-4995-9eac-a88da6089b0d")
 	)
 	(no_connect
-		(at 229.87 120.65)
+		(at 203.835 120.65)
 		(uuid "838cb5b8-99c9-4093-a484-8b7e79c68fab")
 	)
 	(no_connect
-		(at 83.82 62.23)
+		(at 93.98 62.23)
 		(uuid "840db87f-88de-4aaa-bfd1-4eed02343cc8")
 	)
 	(no_connect
-		(at 83.82 138.43)
+		(at 93.98 138.43)
 		(uuid "859254de-46f9-4030-b117-d95c990f3aee")
 	)
 	(no_connect
-		(at 83.82 128.27)
+		(at 93.98 128.27)
 		(uuid "85a73bfc-1fe8-4385-89de-2a77f834018e")
 	)
 	(no_connect
-		(at 83.82 31.75)
+		(at 93.98 31.75)
 		(uuid "8704c581-92cb-41e4-be12-df1d37aeaca0")
 	)
 	(no_connect
-		(at 83.82 110.49)
+		(at 93.98 110.49)
 		(uuid "8738a291-1b7b-48c9-8625-8d918cfae35a")
 	)
 	(no_connect
-		(at 83.82 118.11)
+		(at 93.98 118.11)
 		(uuid "8b78d9ea-e9b9-4965-b26a-eaff3354a2be")
 	)
 	(no_connect
-		(at 229.87 146.05)
+		(at 203.835 146.05)
 		(uuid "8e6d4169-d7e0-445f-a99d-fb7bde8cc542")
 	)
 	(no_connect
-		(at 180.975 45.085)
+		(at 177.165 45.085)
 		(uuid "96d982cc-9f89-4b08-a035-c12169a4422b")
 	)
 	(no_connect
-		(at 83.82 97.79)
+		(at 93.98 97.79)
 		(uuid "97d19590-6da6-4a06-ada4-637ac8209cfb")
 	)
 	(no_connect
-		(at 229.87 97.79)
+		(at 203.835 97.79)
 		(uuid "affbae10-315b-4eb6-8b63-2c88c2466e4c")
 	)
 	(no_connect
-		(at 83.82 146.05)
+		(at 93.98 146.05)
 		(uuid "b02d8d67-e9a8-4b79-b940-5206e91cf9c5")
 	)
 	(no_connect
-		(at 178.435 60.325)
+		(at 174.625 60.325)
 		(uuid "bab9c5d8-b0c3-4638-8616-ddcc6ff2ac66")
 	)
 	(no_connect
-		(at 83.82 85.09)
+		(at 93.98 85.09)
 		(uuid "bcb6d49a-cdfe-4d37-a72a-55c21c10f765")
 	)
 	(no_connect
-		(at 229.87 133.35)
+		(at 203.835 133.35)
 		(uuid "beaa7bd2-38b4-4019-b372-cf368c1f692c")
 	)
 	(no_connect
-		(at 229.87 100.33)
+		(at 203.835 100.33)
 		(uuid "bff47888-2f34-4966-8360-e7c5d38dab1d")
 	)
 	(no_connect
-		(at 83.82 123.19)
+		(at 93.98 123.19)
 		(uuid "c0baf60e-554a-444d-b464-b4b23bcfe7ad")
 	)
 	(no_connect
-		(at 83.82 57.15)
+		(at 93.98 57.15)
 		(uuid "c3110092-bc45-4109-bed8-65a1a1a72cb7")
 	)
 	(no_connect
-		(at 83.82 115.57)
+		(at 93.98 115.57)
 		(uuid "c6aa616e-36ae-4746-a063-7eac7508a7aa")
 	)
 	(no_connect
-		(at 229.87 105.41)
+		(at 203.835 105.41)
 		(uuid "c8fdf19d-a5d7-4cd2-bf3a-2e8910b5d0af")
 	)
 	(no_connect
-		(at 229.87 138.43)
+		(at 203.835 138.43)
 		(uuid "cb8b4027-ccaf-445f-890a-abd06c62b863")
 	)
 	(no_connect
-		(at 83.82 92.71)
+		(at 93.98 92.71)
 		(uuid "d2587a65-e56a-4600-b7e7-0a0f1814663b")
 	)
 	(no_connect
-		(at 83.82 133.35)
+		(at 93.98 133.35)
 		(uuid "d29e3a2c-02f3-4504-97ce-376766c2ff69")
 	)
 	(no_connect
-		(at 229.87 82.55)
+		(at 203.835 82.55)
 		(uuid "d3544acd-0a3b-4ef7-9b93-3ccbd989e432")
 	)
 	(no_connect
-		(at 83.82 90.17)
+		(at 93.98 90.17)
 		(uuid "d43ae165-a647-4b91-a91a-10b506506c3c")
 	)
 	(no_connect
-		(at 83.82 140.97)
+		(at 93.98 140.97)
 		(uuid "d4aaa9e6-ab60-4ad3-975e-ab3dbd7d427a")
 	)
 	(no_connect
-		(at 83.82 49.53)
+		(at 93.98 49.53)
 		(uuid "d569adf8-1e13-4f68-96bf-3c9b4b61c037")
 	)
 	(no_connect
-		(at 229.87 46.99)
+		(at 203.835 46.99)
 		(uuid "d84ae70f-5e46-4fe5-8155-4f627c6393b2")
 	)
 	(no_connect
-		(at 229.87 54.61)
+		(at 203.835 54.61)
 		(uuid "db6619d7-6b5c-47b4-ac46-2b8445980edf")
 	)
 	(no_connect
-		(at 229.87 69.85)
+		(at 203.835 69.85)
 		(uuid "e0f76081-a58b-42ea-b943-bcf34105ab1a")
 	)
 	(no_connect
-		(at 83.82 46.99)
+		(at 93.98 46.99)
 		(uuid "e2329bb6-2dc3-4555-a203-9063778ca408")
 	)
 	(no_connect
-		(at 229.87 90.17)
+		(at 203.835 90.17)
 		(uuid "e31a4692-6a4b-44c2-9406-3d6ef12d9851")
 	)
 	(no_connect
-		(at 229.87 123.19)
+		(at 203.835 123.19)
 		(uuid "eb05aa59-9240-4bdd-9968-fbf25f33bd02")
 	)
 	(no_connect
-		(at 229.87 29.21)
+		(at 203.835 29.21)
 		(uuid "eb3d7522-31aa-4034-959a-c2ae7c042e41")
 	)
 	(no_connect
-		(at 229.87 49.53)
+		(at 203.835 49.53)
 		(uuid "eb4a3c41-7afe-4dfc-801b-b334ae2d5456")
 	)
 	(no_connect
-		(at 183.515 45.085)
+		(at 179.705 45.085)
 		(uuid "eca3a8cc-f2fc-42f5-8545-7d78ec3d96bc")
 	)
 	(no_connect
-		(at 229.87 113.03)
+		(at 203.835 113.03)
 		(uuid "f01e385c-f3af-434f-bfff-99b049eada0f")
 	)
 	(no_connect
-		(at 229.87 143.51)
+		(at 203.835 143.51)
 		(uuid "f413ac14-349b-4655-adc0-54b69e09833a")
 	)
 	(no_connect
-		(at 83.82 105.41)
+		(at 93.98 105.41)
 		(uuid "f54d8c10-192e-438d-8adb-e376cc715b25")
 	)
 	(no_connect
-		(at 83.82 29.21)
+		(at 93.98 29.21)
 		(uuid "f855f5e4-9529-4e41-abd4-255640fcbe1b")
 	)
 	(no_connect
-		(at 229.87 95.25)
+		(at 203.835 95.25)
 		(uuid "fbc42b24-be10-4450-a782-aef7f8d8c2d9")
 	)
 	(no_connect
-		(at 229.87 85.09)
+		(at 203.835 85.09)
 		(uuid "fcd4c9bb-c0bc-4f17-b967-005a57b19100")
 	)
 	(wire
 		(pts
-			(xy 80.01 74.93) (xy 83.82 74.93)
+			(xy 203.835 128.27) (xy 207.645 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0003a7d7-51f5-4ead-899e-e73be5124d2e")
+	)
+	(wire
+		(pts
+			(xy 90.17 74.93) (xy 93.98 74.93)
 		)
 		(stroke
 			(width 0)
@@ -5682,7 +5692,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 43.18) (xy 195.58 62.23)
+			(xy 191.77 43.18) (xy 191.77 62.23)
 		)
 		(stroke
 			(width 0)
@@ -5692,7 +5702,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.825 79.375) (xy 148.59 79.375)
+			(xy 123.825 79.375) (xy 144.78 79.375)
 		)
 		(stroke
 			(width 0)
@@ -5702,7 +5712,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 100.33) (xy 210.82 59.69)
+			(xy 196.215 100.33) (xy 196.215 59.69)
 		)
 		(stroke
 			(width 0)
@@ -5712,7 +5722,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.275 79.375) (xy 165.1 79.375)
+			(xy 164.465 79.375) (xy 161.29 79.375)
 		)
 		(stroke
 			(width 0)
@@ -5722,7 +5732,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.275 79.375) (xy 168.275 39.37)
+			(xy 164.465 79.375) (xy 164.465 39.37)
 		)
 		(stroke
 			(width 0)
@@ -5732,7 +5742,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 79.375) (xy 149.86 79.375)
+			(xy 144.78 79.375) (xy 146.05 79.375)
 		)
 		(stroke
 			(width 0)
@@ -5742,7 +5752,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 74.93) (xy 92.075 74.93)
+			(xy 93.98 74.93) (xy 102.235 74.93)
 		)
 		(stroke
 			(width 0)
@@ -5752,7 +5762,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 59.69) (xy 229.87 59.69)
+			(xy 196.215 59.69) (xy 203.835 59.69)
 		)
 		(stroke
 			(width 0)
@@ -5762,13 +5772,13 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 57.15) (xy 233.68 57.15)
+			(xy 203.835 59.69) (xy 207.645 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4548c818-238d-4962-bcd8-89fba789cbb7")
+		(uuid "52ed1052-5b72-4a63-bda5-dde2176489d1")
 	)
 	(wire
 		(pts
@@ -5782,7 +5792,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 135.89) (xy 176.53 89.535)
+			(xy 172.72 135.89) (xy 172.72 89.535)
 		)
 		(stroke
 			(width 0)
@@ -5792,7 +5802,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.185 39.37) (xy 210.185 57.15)
+			(xy 195.58 39.37) (xy 195.58 57.15)
 		)
 		(stroke
 			(width 0)
@@ -5802,17 +5812,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 62.23) (xy 229.87 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6374f612-3b51-423f-aab5-ba364292663c")
-	)
-	(wire
-		(pts
-			(xy 180.975 60.325) (xy 180.975 64.77)
+			(xy 177.165 60.325) (xy 177.165 64.77)
 		)
 		(stroke
 			(width 0)
@@ -5822,17 +5822,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 59.69) (xy 233.68 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7727d6c1-725f-415c-9399-30a1a333c000")
-	)
-	(wire
-		(pts
-			(xy 195.58 62.23) (xy 229.87 62.23)
+			(xy 191.77 62.23) (xy 203.835 62.23)
 		)
 		(stroke
 			(width 0)
@@ -5842,7 +5832,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 89.535) (xy 148.59 79.375)
+			(xy 144.78 89.535) (xy 144.78 79.375)
 		)
 		(stroke
 			(width 0)
@@ -5852,7 +5842,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 100.33) (xy 80.01 100.33)
+			(xy 93.98 100.33) (xy 90.17 100.33)
 		)
 		(stroke
 			(width 0)
@@ -5862,7 +5852,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 135.89) (xy 229.87 135.89)
+			(xy 172.72 135.89) (xy 203.835 135.89)
 		)
 		(stroke
 			(width 0)
@@ -5872,7 +5862,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 128.27) (xy 229.87 128.27)
+			(xy 196.215 128.27) (xy 203.835 128.27)
 		)
 		(stroke
 			(width 0)
@@ -5882,7 +5872,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.275 39.37) (xy 210.185 39.37)
+			(xy 164.465 39.37) (xy 195.58 39.37)
 		)
 		(stroke
 			(width 0)
@@ -5892,7 +5882,17 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 100.33) (xy 92.075 100.33)
+			(xy 203.835 57.15) (xy 207.645 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e2efea6-c6c9-4adf-bbf0-01992f5802b2")
+	)
+	(wire
+		(pts
+			(xy 93.98 100.33) (xy 102.235 100.33)
 		)
 		(stroke
 			(width 0)
@@ -5912,7 +5912,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 57.15) (xy 210.185 57.15)
+			(xy 195.58 57.15) (xy 203.835 57.15)
 		)
 		(stroke
 			(width 0)
@@ -5922,7 +5922,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.075 100.33) (xy 92.075 74.93)
+			(xy 102.235 100.33) (xy 102.235 74.93)
 		)
 		(stroke
 			(width 0)
@@ -5932,7 +5932,7 @@
 	)
 	(wire
 		(pts
-			(xy 178.435 43.18) (xy 195.58 43.18)
+			(xy 174.625 43.18) (xy 191.77 43.18)
 		)
 		(stroke
 			(width 0)
@@ -5942,7 +5942,17 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 89.535) (xy 148.59 89.535)
+			(xy 203.835 64.77) (xy 207.645 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c79af356-f285-403d-b46f-8c461367dc63")
+	)
+	(wire
+		(pts
+			(xy 146.05 89.535) (xy 144.78 89.535)
 		)
 		(stroke
 			(width 0)
@@ -5952,17 +5962,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 135.89) (xy 233.68 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc8a0682-bb2e-4ef0-a6b6-6530eb043650")
-	)
-	(wire
-		(pts
-			(xy 165.1 89.535) (xy 176.53 89.535)
+			(xy 161.29 89.535) (xy 172.72 89.535)
 		)
 		(stroke
 			(width 0)
@@ -5972,7 +5972,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 64.77) (xy 180.975 64.77)
+			(xy 177.165 64.77) (xy 203.835 64.77)
 		)
 		(stroke
 			(width 0)
@@ -5982,7 +5982,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.825 64.77) (xy 180.975 64.77)
+			(xy 123.825 64.77) (xy 177.165 64.77)
 		)
 		(stroke
 			(width 0)
@@ -6002,23 +6002,13 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 64.77) (xy 229.87 64.77)
+			(xy 203.835 62.23) (xy 207.645 62.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "db36c417-8339-4dd8-9c3d-4be932138824")
-	)
-	(wire
-		(pts
-			(xy 229.87 128.27) (xy 233.68 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd4e78a1-fea0-481f-ac32-498cb5ca11ab")
+		(uuid "dd12b340-985c-4448-8e01-1531f8465e84")
 	)
 	(wire
 		(pts
@@ -6032,7 +6022,17 @@
 	)
 	(wire
 		(pts
-			(xy 123.825 100.33) (xy 210.82 100.33)
+			(xy 203.835 135.89) (xy 207.645 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec1e626d-d628-415c-a6fd-9d7326673f2f")
+	)
+	(wire
+		(pts
+			(xy 123.825 100.33) (xy 196.215 100.33)
 		)
 		(stroke
 			(width 0)
@@ -6042,7 +6042,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 128.27) (xy 210.82 100.33)
+			(xy 196.215 128.27) (xy 196.215 100.33)
 		)
 		(stroke
 			(width 0)
@@ -6052,7 +6052,7 @@
 	)
 	(wire
 		(pts
-			(xy 178.435 43.18) (xy 178.435 45.085)
+			(xy 174.625 43.18) (xy 174.625 45.085)
 		)
 		(stroke
 			(width 0)
@@ -6062,7 +6062,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.075 100.33) (xy 123.825 100.33)
+			(xy 102.235 100.33) (xy 123.825 100.33)
 		)
 		(stroke
 			(width 0)
@@ -6088,15 +6088,295 @@
 				(type solid)
 			)
 		)
-		(column_widths 42.545)
+		(column_widths 59.055)
 		(row_heights 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54
 			2.54 2.54 2.54
 		)
 		(cells
-			(table_cell "CAN2_LOW"
+			(table_cell "Ignation Coil1 (Cyl.1, 4)(1.25)(DO LO)"
 				(exclude_from_sim no)
-				(at 239.268 109.093 0)
-				(size 42.545 2.54)
+				(at 25.4 109.22 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "b840414e-caf5-4bee-9ee0-62b0c5d7137e")
+			)
+			(table_cell "Stepper Motor D(-)"
+				(exclude_from_sim no)
+				(at 25.4 111.76 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "8dfd9482-5ead-4805-9dce-735f149dbb7a")
+			)
+			(table_cell "Vehicle speed sensor Signal"
+				(exclude_from_sim no)
+				(at 25.4 114.3 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "48fe9b80-a2d8-4015-8407-9fcae2c5e6a9")
+			)
+			(table_cell "CNG (Bi-Fuel) Switch"
+				(exclude_from_sim no)
+				(at 25.4 116.84 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "35a07da5-64a3-46fb-aad6-fe64a28846ce")
+			)
+			(table_cell "NC"
+				(exclude_from_sim no)
+				(at 25.4 119.38 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "2300e585-7282-4e8c-a424-74e5cd07da2a")
+			)
+			(table_cell "NC"
+				(exclude_from_sim no)
+				(at 25.4 121.92 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "8f3ba8cd-64f7-4aee-9225-7614f9212f7b")
+			)
+			(table_cell "NC"
+				(exclude_from_sim no)
+				(at 25.4 124.46 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "5a5b5fd7-f632-4d6b-854a-014959b20761")
+			)
+			(table_cell "Gas Pressure Sensor (high) - Piezoelectric Signal"
+				(exclude_from_sim no)
+				(at 25.4 127 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "6d704771-ce70-48ad-b418-aca04ba6a282")
+			)
+			(table_cell "Gasoline Fuel Tank Level Sensor Ground"
+				(exclude_from_sim no)
+				(at 25.4 129.54 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "81f2c0f0-1af6-4871-bdf2-73d9f9094196")
+			)
+			(table_cell "Gasoline Fuel Tank Level Sensor Signal"
+				(exclude_from_sim no)
+				(at 25.4 132.08 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "450bae40-c843-48a0-aab0-e950231a8dd1")
+			)
+			(table_cell "FAN Sense (Both High Low)"
+				(exclude_from_sim no)
+				(at 25.4 134.62 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "470d3948-d8a0-47ba-8227-55287bb8c1e1")
+			)
+			(table_cell "CRK Shaft Position Sensor (VR) Signal A"
+				(exclude_from_sim no)
+				(at 25.4 137.16 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "3423bb7f-7f86-4ccd-bc21-03cf6e7861fa")
+			)
+			(table_cell "CRK Shaft Position Sensor (VR) Signal B"
+				(exclude_from_sim no)
+				(at 25.4 139.7 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "fb13aca4-98c9-4393-86df-dcefa8747c1f")
+			)
+			(table_cell "CRK Shaft Position Sensor (VR) Sheild"
+				(exclude_from_sim no)
+				(at 25.4 142.24 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "89f5ddf2-7e36-4667-a662-bcd8f166a611")
+			)
+			(table_cell "Knock Sensor Sheild"
+				(exclude_from_sim no)
+				(at 25.4 144.78 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "46bba65b-d9ff-4274-9818-37c8f7365a22")
+			)
+		)
+	)
+	(table
+		(column_count 1)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 59.055)
+		(row_heights 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54
+			2.54 2.54 2.54
+		)
+		(cells
+			(table_cell "CAN_LOW"
+				(exclude_from_sim no)
+				(at 213.36 109.093 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6110,10 +6390,10 @@
 				)
 				(uuid "b840414e-caf5-4bee-9ee0-62b0c5d7137e")
 			)
-			(table_cell "CAN2_HIGH"
+			(table_cell "CAN_HIGH"
 				(exclude_from_sim no)
-				(at 239.268 111.633 0)
-				(size 42.545 2.54)
+				(at 213.36 111.633 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6127,10 +6407,10 @@
 				)
 				(uuid "8dfd9482-5ead-4805-9dce-735f149dbb7a")
 			)
-			(table_cell "NC"
+			(table_cell "OBD Line (LIN)"
 				(exclude_from_sim no)
-				(at 239.268 114.173 0)
-				(size 42.545 2.54)
+				(at 213.36 114.173 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6144,10 +6424,10 @@
 				)
 				(uuid "48fe9b80-a2d8-4015-8407-9fcae2c5e6a9")
 			)
-			(table_cell "NC"
+			(table_cell "AC Compressor Relay Out"
 				(exclude_from_sim no)
-				(at 239.268 116.713 0)
-				(size 42.545 2.54)
+				(at 213.36 116.713 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6161,10 +6441,10 @@
 				)
 				(uuid "35a07da5-64a3-46fb-aad6-fe64a28846ce")
 			)
-			(table_cell "Fuel Pump Relay (DO LO)"
+			(table_cell "Fuel Pump Relay Out"
 				(exclude_from_sim no)
-				(at 239.268 119.253 0)
-				(size 42.545 2.54)
+				(at 213.36 119.253 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6180,8 +6460,8 @@
 			)
 			(table_cell "NC"
 				(exclude_from_sim no)
-				(at 239.268 121.793 0)
-				(size 42.545 2.54)
+				(at 213.36 121.793 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6195,10 +6475,10 @@
 				)
 				(uuid "8f3ba8cd-64f7-4aee-9225-7614f9212f7b")
 			)
-			(table_cell "Upstream Oxygen Sensor Heater B(0.85)"
+			(table_cell "Upstream Oxygen sensor Heater Output (0.85)"
 				(exclude_from_sim no)
-				(at 239.268 124.333 0)
-				(size 42.545 2.54)
+				(at 213.36 124.333 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6212,10 +6492,10 @@
 				)
 				(uuid "5a5b5fd7-f632-4d6b-854a-014959b20761")
 			)
-			(table_cell "E40"
+			(table_cell "Ground (M1)"
 				(exclude_from_sim no)
-				(at 239.268 126.873 0)
-				(size 42.545 2.54)
+				(at 213.36 126.873 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6229,10 +6509,10 @@
 				)
 				(uuid "6d704771-ce70-48ad-b418-aca04ba6a282")
 			)
-			(table_cell "TCO_PWM (Provision)"
+			(table_cell "CNG Tank Press PWM Output"
 				(exclude_from_sim no)
-				(at 239.268 129.413 0)
-				(size 42.545 2.54)
+				(at 213.36 129.413 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6248,8 +6528,8 @@
 			)
 			(table_cell "NC"
 				(exclude_from_sim no)
-				(at 239.268 131.953 0)
-				(size 42.545 2.54)
+				(at 213.36 131.953 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6263,10 +6543,10 @@
 				)
 				(uuid "450bae40-c843-48a0-aab0-e950231a8dd1")
 			)
-			(table_cell "Main Relay Sense (DI +12)"
+			(table_cell "+12v Main Relay and Sense Input"
 				(exclude_from_sim no)
-				(at 239.268 134.493 0)
-				(size 42.545 2.54)
+				(at 213.36 134.493 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6282,8 +6562,8 @@
 			)
 			(table_cell "Gasoline Injector (1.0)(Cyl2)"
 				(exclude_from_sim no)
-				(at 239.268 137.033 0)
-				(size 42.545 2.54)
+				(at 213.36 137.033 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6299,8 +6579,8 @@
 			)
 			(table_cell "Gasoline Injector (1.0)(Cyl4)"
 				(exclude_from_sim no)
-				(at 239.268 139.573 0)
-				(size 42.545 2.54)
+				(at 213.36 139.573 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6316,8 +6596,8 @@
 			)
 			(table_cell "Gas Injector (HD)(1.0)(Cyl2)"
 				(exclude_from_sim no)
-				(at 239.268 142.113 0)
-				(size 42.545 2.54)
+				(at 213.36 142.113 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6333,8 +6613,8 @@
 			)
 			(table_cell "Gas Injector (HD)(1.0)(Cyl4)"
 				(exclude_from_sim no)
-				(at 239.268 144.653 0)
-				(size 42.545 2.54)
+				(at 213.36 144.653 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6368,15 +6648,15 @@
 				(type solid)
 			)
 		)
-		(column_widths 42.545)
+		(column_widths 59.055)
 		(row_heights 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54
 			2.54 2.54 2.54
 		)
 		(cells
-			(table_cell "TMAP sensor GND"
+			(table_cell "TMAP sensor Ground"
 				(exclude_from_sim no)
-				(at 239.268 27.94 0)
-				(size 42.545 2.54)
+				(at 213.36 27.94 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6390,10 +6670,10 @@
 				)
 				(uuid "d7bf2aa3-a14a-4817-90ac-01adf34fee8f")
 			)
-			(table_cell "TMAP sensor Signal2"
+			(table_cell "TMAP sensor Temperature Signal"
 				(exclude_from_sim no)
-				(at 239.268 30.48 0)
-				(size 42.545 2.54)
+				(at 213.36 30.48 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6409,8 +6689,8 @@
 			)
 			(table_cell "NC"
 				(exclude_from_sim no)
-				(at 239.268 33.02 0)
-				(size 42.545 2.54)
+				(at 213.36 33.02 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6424,10 +6704,10 @@
 				)
 				(uuid "2de1008b-b71a-428f-8166-ece9a3756765")
 			)
-			(table_cell "CNG_FTL_PWM"
+			(table_cell "CNG Fuel Tank Press. PWM Out"
 				(exclude_from_sim no)
-				(at 239.268 35.56 0)
-				(size 42.545 2.54)
+				(at 213.36 35.56 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6441,10 +6721,10 @@
 				)
 				(uuid "efd4f132-bd38-4af1-ace7-75cf80c4d816")
 			)
-			(table_cell "FAN HIGH (DO LO)"
+			(table_cell "Fan High Output"
 				(exclude_from_sim no)
-				(at 239.268 38.1 0)
-				(size 42.545 2.54)
+				(at 213.36 38.1 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6458,10 +6738,10 @@
 				)
 				(uuid "0c72f658-fba8-45b6-82ad-c043a732106e")
 			)
-			(table_cell "Upstream Oxygen Sensor GND"
+			(table_cell "Upstream Oxygen Sensor Ground"
 				(exclude_from_sim no)
-				(at 239.268 40.64 0)
-				(size 42.545 2.54)
+				(at 213.36 40.64 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6475,10 +6755,10 @@
 				)
 				(uuid "8801cc05-dca9-4f95-90e1-b92f81e1a202")
 			)
-			(table_cell "NC"
+			(table_cell "Shut off valve at Gas Regulator Out"
 				(exclude_from_sim no)
-				(at 239.268 43.18 0)
-				(size 42.545 2.54)
+				(at 213.36 43.18 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6492,10 +6772,10 @@
 				)
 				(uuid "bd8d7303-57c2-40f7-afe4-757837bfec76")
 			)
-			(table_cell "Shut off valve at PCD (11W) ?(DO LO)"
+			(table_cell "Shut off valve on Tank Output"
 				(exclude_from_sim no)
-				(at 239.268 45.72 0)
-				(size 42.545 2.54)
+				(at 213.36 45.72 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6509,10 +6789,10 @@
 				)
 				(uuid "fb9b52d6-bf36-4f01-88e5-b585ca9f3ae8")
 			)
-			(table_cell "Hot Warning Lamp (DO LO)"
+			(table_cell "Hot Warning Lamp Out"
 				(exclude_from_sim no)
-				(at 239.268 48.26 0)
-				(size 42.545 2.54)
+				(at 213.36 48.26 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6526,10 +6806,10 @@
 				)
 				(uuid "58a7af34-27a5-4475-bc43-bb983e31635b")
 			)
-			(table_cell "Canistor Purge Solenoid valve (DO LO)"
+			(table_cell "Canistor Purge Solenoid valve Out"
 				(exclude_from_sim no)
-				(at 239.268 50.8 0)
-				(size 42.545 2.54)
+				(at 213.36 50.8 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6543,10 +6823,10 @@
 				)
 				(uuid "8236cf1f-65d6-40f0-bcd5-1a1775aaaa2f")
 			)
-			(table_cell "Check Engine Lamp (DO LO)"
+			(table_cell "Check Engine Lamp Out"
 				(exclude_from_sim no)
-				(at 239.268 53.34 0)
-				(size 42.545 2.54)
+				(at 213.36 53.34 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6560,10 +6840,10 @@
 				)
 				(uuid "4739354a-847d-4983-b9df-4ff261984512")
 			)
-			(table_cell "Main Relay (DO LO)"
+			(table_cell "Main Relay Output"
 				(exclude_from_sim no)
-				(at 239.268 55.88 0)
-				(size 42.545 2.54)
+				(at 213.36 55.88 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6577,10 +6857,10 @@
 				)
 				(uuid "ef3d96b6-c8a8-4843-82ba-db5c0607347a")
 			)
-			(table_cell "Chassis (Ground) (2.0)"
+			(table_cell "Chassis Ground (2.0)"
 				(exclude_from_sim no)
-				(at 239.268 58.42 0)
-				(size 42.545 2.54)
+				(at 213.36 58.42 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6594,10 +6874,10 @@
 				)
 				(uuid "46557c31-fb34-46a0-8af3-ff7f970d7821")
 			)
-			(table_cell "Ignition key (rom junction: 0.5)(DI)"
+			(table_cell "Ignition key Input(0.5)"
 				(exclude_from_sim no)
-				(at 239.268 60.96 0)
-				(size 42.545 2.54)
+				(at 213.36 60.96 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6611,10 +6891,10 @@
 				)
 				(uuid "17c8ff20-79a7-439a-9694-65b75796a2d7")
 			)
-			(table_cell "Battery terminal(+) (1.0)"
+			(table_cell "Battery terminal +12v In (1.0)"
 				(exclude_from_sim no)
-				(at 239.268 63.5 0)
-				(size 42.545 2.54)
+				(at 213.36 63.5 0)
+				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -6627,6 +6907,566 @@
 					(justify left)
 				)
 				(uuid "3efd875e-2025-41bc-84b4-e669e12d1b91")
+			)
+		)
+	)
+	(table
+		(column_count 1)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 59.055)
+		(row_heights 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54
+			2.54 2.54 2.54
+		)
+		(cells
+			(table_cell "TMAP sensor Pressure Signal"
+				(exclude_from_sim no)
+				(at 213.36 68.453 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+				(uuid "89354454-7397-4b3f-8aec-9af504bec624")
+			)
+			(table_cell "TMAP sensor Supply +5V"
+				(exclude_from_sim no)
+				(at 213.36 70.993 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+				(uuid "3111f247-826c-40c0-bfaf-ab78312fc3d6")
+			)
+			(table_cell "NC"
+				(exclude_from_sim no)
+				(at 213.36 73.533 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+				(uuid "c6f07ed8-a151-408e-a5e0-bd7555d9c3e7")
+			)
+			(table_cell "CNG Fuel Type Indication Lamp Out"
+				(exclude_from_sim no)
+				(at 213.36 76.073 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+				(uuid "9596457a-9645-430b-90d4-0974d096765a")
+			)
+			(table_cell "Fan Low Output"
+				(exclude_from_sim no)
+				(at 213.36 78.613 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+				(uuid "8160384b-a440-43ee-879d-69d997d34aad")
+			)
+			(table_cell "Upstream Oxygen Sensor Signal"
+				(exclude_from_sim no)
+				(at 213.36 81.153 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+				(uuid "5d762cd5-5272-430c-8f6c-3bbe0237b392")
+			)
+			(table_cell "NC"
+				(exclude_from_sim no)
+				(at 213.36 83.693 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+				(uuid "e05352f8-3d27-4f6a-b32d-440637a777e9")
+			)
+			(table_cell "Immobilizer (L-Line)"
+				(exclude_from_sim no)
+				(at 213.36 86.233 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+				(uuid "42b7e29a-6864-464c-a028-08141fbb849e")
+			)
+			(table_cell "Fuel Tank Level PWM Out"
+				(exclude_from_sim no)
+				(at 213.36 88.773 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+				(uuid "dd0e5767-7d96-48bd-b36d-a7343bd4f286")
+			)
+			(table_cell "Tacho PWM Output"
+				(exclude_from_sim no)
+				(at 213.36 91.313 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+				(uuid "1eea2675-7ab8-4943-add5-150a23bc7944")
+			)
+			(table_cell "NC"
+				(exclude_from_sim no)
+				(at 213.36 93.853 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+				(uuid "73c69ff8-e6ea-4180-8a8b-ed749ea8645c")
+			)
+			(table_cell "Gasoline Injector (1.0)(Cyl3)"
+				(exclude_from_sim no)
+				(at 213.36 96.393 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+				(uuid "0a9014a3-b12e-48a0-9813-e00f177b80bf")
+			)
+			(table_cell "Gasoline Injector (1.0)(Cyl1)"
+				(exclude_from_sim no)
+				(at 213.36 98.933 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+				(uuid "2827d025-9dae-4e61-a4bb-747daeb1d5cc")
+			)
+			(table_cell "Gas Injector (HD)(1.0)(Cyl3)"
+				(exclude_from_sim no)
+				(at 213.36 101.473 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+				(uuid "fccb8337-c1de-4568-8a71-e9bf2b8e5dcd")
+			)
+			(table_cell "Gas Injector (HD)(1.0)(Cyl1)"
+				(exclude_from_sim no)
+				(at 213.36 104.013 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+				(uuid "21da56c8-570f-4cb0-b05a-0d7dde46852d")
+			)
+		)
+	)
+	(table
+		(column_count 1)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 59.055)
+		(row_heights 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54
+			2.54 2.54 2.54
+		)
+		(cells
+			(table_cell "Ignation Coil2 (Cyl.2, 3)(1.25) Output"
+				(exclude_from_sim no)
+				(at 25.4 68.58 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "89354454-7397-4b3f-8aec-9af504bec624")
+			)
+			(table_cell "Stepper Motor A(+)"
+				(exclude_from_sim no)
+				(at 25.4 71.12 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "3111f247-826c-40c0-bfaf-ab78312fc3d6")
+			)
+			(table_cell "Chassis (Ground) (2.0)(E13B)"
+				(exclude_from_sim no)
+				(at 25.4 73.66 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "c6f07ed8-a151-408e-a5e0-bd7555d9c3e7")
+			)
+			(table_cell "CAM Shaft Position Sensor Ground"
+				(exclude_from_sim no)
+				(at 25.4 76.2 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "9596457a-9645-430b-90d4-0974d096765a")
+			)
+			(table_cell "NC"
+				(exclude_from_sim no)
+				(at 25.4 78.74 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "8160384b-a440-43ee-879d-69d997d34aad")
+			)
+			(table_cell "NC"
+				(exclude_from_sim no)
+				(at 25.4 81.28 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "5d762cd5-5272-430c-8f6c-3bbe0237b392")
+			)
+			(table_cell "NC"
+				(exclude_from_sim no)
+				(at 25.4 83.82 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "e05352f8-3d27-4f6a-b32d-440637a777e9")
+			)
+			(table_cell "Gas Tank Pressure Sensor (Piezoelectric) Ground"
+				(exclude_from_sim no)
+				(at 25.4 86.36 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "42b7e29a-6864-464c-a028-08141fbb849e")
+			)
+			(table_cell "Gas Rack Temp/Press Sensor - Temperature Signal"
+				(exclude_from_sim no)
+				(at 25.4 88.9 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "dd0e5767-7d96-48bd-b36d-a7343bd4f286")
+			)
+			(table_cell "Engine Coolant Temperature Sensor Signal"
+				(exclude_from_sim no)
+				(at 25.4 91.44 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "1eea2675-7ab8-4943-add5-150a23bc7944")
+			)
+			(table_cell "3  State Pressure Switch"
+				(exclude_from_sim no)
+				(at 25.4 93.98 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "73c69ff8-e6ea-4180-8a8b-ed749ea8645c")
+			)
+			(table_cell "AC Compressor Control Relay Output"
+				(exclude_from_sim no)
+				(at 25.4 96.52 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "0a9014a3-b12e-48a0-9813-e00f177b80bf")
+			)
+			(table_cell "Shorted to GND only in case of Peugeot 405/PARS(M13)"
+				(exclude_from_sim no)
+				(at 25.4 99.06 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "2827d025-9dae-4e61-a4bb-747daeb1d5cc")
+			)
+			(table_cell "Knock Sensor GND"
+				(exclude_from_sim no)
+				(at 25.4 101.6 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "fccb8337-c1de-4568-8a71-e9bf2b8e5dcd")
+			)
+			(table_cell "Knock Sensor Signal"
+				(exclude_from_sim no)
+				(at 25.4 104.14 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "21da56c8-570f-4cb0-b05a-0d7dde46852d")
 			)
 		)
 	)
@@ -6655,7 +7495,7 @@
 		(cells
 			(table_cell "Ignation Sheild"
 				(exclude_from_sim no)
-				(at 15.113 27.94 0)
+				(at 25.4 27.94 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6672,7 +7512,7 @@
 			)
 			(table_cell "Stepper Motor C(-)"
 				(exclude_from_sim no)
-				(at 15.113 30.48 0)
+				(at 25.4 30.48 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6689,7 +7529,7 @@
 			)
 			(table_cell "Stepper Motor B(+)"
 				(exclude_from_sim no)
-				(at 15.113 33.02 0)
+				(at 25.4 33.02 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6704,9 +7544,9 @@
 				)
 				(uuid "2de1008b-b71a-428f-8166-ece9a3756765")
 			)
-			(table_cell "CAM Shaft Position Sensor Signal(+)"
+			(table_cell "CAM Shaft Position Sensor Signal"
 				(exclude_from_sim no)
-				(at 15.113 35.56 0)
+				(at 25.4 35.56 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6721,9 +7561,9 @@
 				)
 				(uuid "efd4f132-bd38-4af1-ace7-75cf80c4d816")
 			)
-			(table_cell "?  Condendor Press High"
+			(table_cell "Condendor Press High"
 				(exclude_from_sim no)
-				(at 15.113 38.1 0)
+				(at 25.4 38.1 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6740,7 +7580,7 @@
 			)
 			(table_cell "NC"
 				(exclude_from_sim no)
-				(at 15.113 40.64 0)
+				(at 25.4 40.64 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6757,7 +7597,7 @@
 			)
 			(table_cell "NC"
 				(exclude_from_sim no)
-				(at 15.113 43.18 0)
+				(at 25.4 43.18 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6774,7 +7614,7 @@
 			)
 			(table_cell "NC"
 				(exclude_from_sim no)
-				(at 15.113 45.72 0)
+				(at 25.4 45.72 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6789,9 +7629,9 @@
 				)
 				(uuid "fb9b52d6-bf36-4f01-88e5-b585ca9f3ae8")
 			)
-			(table_cell "Eng. Coolant Temperature Sensor GND"
+			(table_cell "Eng. Coolant Temperature Sensor Ground"
 				(exclude_from_sim no)
-				(at 15.113 48.26 0)
+				(at 25.4 48.26 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6806,9 +7646,9 @@
 				)
 				(uuid "58a7af34-27a5-4475-bc43-bb983e31635b")
 			)
-			(table_cell "Gas Pressure / Temperature Sensor (high+low) Supply"
+			(table_cell "Gas Rack/Tank Sensors Supply"
 				(exclude_from_sim no)
-				(at 15.113 50.8 0)
+				(at 25.4 50.8 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6823,9 +7663,9 @@
 				)
 				(uuid "8236cf1f-65d6-40f0-bcd5-1a1775aaaa2f")
 			)
-			(table_cell "Gas Pressure / Temperature Sensor (low) Signal Pressure"
+			(table_cell "Gas Rack Temp/Press Sensor - Pressure Signal"
 				(exclude_from_sim no)
-				(at 15.113 53.34 0)
+				(at 25.4 53.34 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6840,9 +7680,9 @@
 				)
 				(uuid "4739354a-847d-4983-b9df-4ff261984512")
 			)
-			(table_cell "Gas Pressure / Temperature Sensor (low) GND"
+			(table_cell "Gas Rack Temp/Press Sensor - Ground"
 				(exclude_from_sim no)
-				(at 15.113 55.88 0)
+				(at 25.4 55.88 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6857,9 +7697,9 @@
 				)
 				(uuid "ef3d96b6-c8a8-4843-82ba-db5c0607347a")
 			)
-			(table_cell "Throttle Position Sensor GND"
+			(table_cell "Throttle Position Sensor Ground"
 				(exclude_from_sim no)
-				(at 15.113 58.42 0)
+				(at 25.4 58.42 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6876,7 +7716,7 @@
 			)
 			(table_cell "Throttle Position Sensor Supply"
 				(exclude_from_sim no)
-				(at 15.113 60.96 0)
+				(at 25.4 60.96 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6893,7 +7733,7 @@
 			)
 			(table_cell "Throttle Position Sensor Signal"
 				(exclude_from_sim no)
-				(at 15.113 63.5 0)
+				(at 25.4 63.5 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6910,848 +7750,8 @@
 			)
 		)
 	)
-	(table
-		(column_count 1)
-		(border
-			(external yes)
-			(header yes)
-			(stroke
-				(width 0)
-				(type solid)
-			)
-		)
-		(separators
-			(rows yes)
-			(cols yes)
-			(stroke
-				(width 0)
-				(type solid)
-			)
-		)
-		(column_widths 42.545)
-		(row_heights 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54
-			2.54 2.54 2.54
-		)
-		(cells
-			(table_cell "TMAP sensor Signal1"
-				(exclude_from_sim no)
-				(at 239.268 68.453 0)
-				(size 42.545 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-				(uuid "89354454-7397-4b3f-8aec-9af504bec624")
-			)
-			(table_cell "TMAP sensor Supply"
-				(exclude_from_sim no)
-				(at 239.268 70.993 0)
-				(size 42.545 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-				(uuid "3111f247-826c-40c0-bfaf-ab78312fc3d6")
-			)
-			(table_cell "NC"
-				(exclude_from_sim no)
-				(at 239.268 73.533 0)
-				(size 42.545 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-				(uuid "c6f07ed8-a151-408e-a5e0-bd7555d9c3e7")
-			)
-			(table_cell "Fuel Type Indication Lamp (DO LO)"
-				(exclude_from_sim no)
-				(at 239.268 76.073 0)
-				(size 42.545 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-				(uuid "9596457a-9645-430b-90d4-0974d096765a")
-			)
-			(table_cell "FAN LOW (DO LO) ? ACAlso"
-				(exclude_from_sim no)
-				(at 239.268 78.613 0)
-				(size 42.545 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-				(uuid "8160384b-a440-43ee-879d-69d997d34aad")
-			)
-			(table_cell "Upstream Oxygen Sensor Signal(+)"
-				(exclude_from_sim no)
-				(at 239.268 81.153 0)
-				(size 42.545 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-				(uuid "5d762cd5-5272-430c-8f6c-3bbe0237b392")
-			)
-			(table_cell "NC"
-				(exclude_from_sim no)
-				(at 239.268 83.693 0)
-				(size 42.545 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-				(uuid "e05352f8-3d27-4f6a-b32d-440637a777e9")
-			)
-			(table_cell "Immobilizer (R-Line)"
-				(exclude_from_sim no)
-				(at 239.268 86.233 0)
-				(size 42.545 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-				(uuid "42b7e29a-6864-464c-a028-08141fbb849e")
-			)
-			(table_cell "FTL_PWM"
-				(exclude_from_sim no)
-				(at 239.268 88.773 0)
-				(size 42.545 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-				(uuid "dd0e5767-7d96-48bd-b36d-a7343bd4f286")
-			)
-			(table_cell "ESS"
-				(exclude_from_sim no)
-				(at 239.268 91.313 0)
-				(size 42.545 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-				(uuid "1eea2675-7ab8-4943-add5-150a23bc7944")
-			)
-			(table_cell "NC"
-				(exclude_from_sim no)
-				(at 239.268 93.853 0)
-				(size 42.545 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-				(uuid "73c69ff8-e6ea-4180-8a8b-ed749ea8645c")
-			)
-			(table_cell "Gasoline Injector (1.0)(Cyl3)"
-				(exclude_from_sim no)
-				(at 239.268 96.393 0)
-				(size 42.545 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-				(uuid "0a9014a3-b12e-48a0-9813-e00f177b80bf")
-			)
-			(table_cell "Gasoline Injector (1.0)(Cyl1)"
-				(exclude_from_sim no)
-				(at 239.268 98.933 0)
-				(size 42.545 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-				(uuid "2827d025-9dae-4e61-a4bb-747daeb1d5cc")
-			)
-			(table_cell "Gas Injector (HD)(1.0)(Cyl3)"
-				(exclude_from_sim no)
-				(at 239.268 101.473 0)
-				(size 42.545 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-				(uuid "fccb8337-c1de-4568-8a71-e9bf2b8e5dcd")
-			)
-			(table_cell "Gas Injector (HD)(1.0)(Cyl1)"
-				(exclude_from_sim no)
-				(at 239.268 104.013 0)
-				(size 42.545 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-				(uuid "21da56c8-570f-4cb0-b05a-0d7dde46852d")
-			)
-		)
-	)
-	(table
-		(column_count 1)
-		(border
-			(external yes)
-			(header yes)
-			(stroke
-				(width 0)
-				(type solid)
-			)
-		)
-		(separators
-			(rows yes)
-			(cols yes)
-			(stroke
-				(width 0)
-				(type solid)
-			)
-		)
-		(column_widths 59.055)
-		(row_heights 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54
-			2.54 2.54 2.54
-		)
-		(cells
-			(table_cell "Ignation Coil2 (Cyl.2, 3)(1.25)(DO LO)"
-				(exclude_from_sim no)
-				(at 15.113 68.58 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "89354454-7397-4b3f-8aec-9af504bec624")
-			)
-			(table_cell "Stepper Motor A(+)"
-				(exclude_from_sim no)
-				(at 15.113 71.12 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "3111f247-826c-40c0-bfaf-ab78312fc3d6")
-			)
-			(table_cell "Chassis (Ground) (2.0)"
-				(exclude_from_sim no)
-				(at 15.113 73.66 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "c6f07ed8-a151-408e-a5e0-bd7555d9c3e7")
-			)
-			(table_cell "CAM Shaft Position Sensor GND"
-				(exclude_from_sim no)
-				(at 15.113 76.2 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "9596457a-9645-430b-90d4-0974d096765a")
-			)
-			(table_cell "NC"
-				(exclude_from_sim no)
-				(at 15.113 78.74 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "8160384b-a440-43ee-879d-69d997d34aad")
-			)
-			(table_cell "NC"
-				(exclude_from_sim no)
-				(at 15.113 81.28 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "5d762cd5-5272-430c-8f6c-3bbe0237b392")
-			)
-			(table_cell "NC"
-				(exclude_from_sim no)
-				(at 15.113 83.82 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "e05352f8-3d27-4f6a-b32d-440637a777e9")
-			)
-			(table_cell "Gas Pressure Sensor (high) - Piezoelectric GND"
-				(exclude_from_sim no)
-				(at 15.113 86.36 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "42b7e29a-6864-464c-a028-08141fbb849e")
-			)
-			(table_cell "Gas Pressure / Temperature Sensor (low) Signal Temp."
-				(exclude_from_sim no)
-				(at 15.113 88.9 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "dd0e5767-7d96-48bd-b36d-a7343bd4f286")
-			)
-			(table_cell "Eng. Coolant Temperature Sensor Signal(+)"
-				(exclude_from_sim no)
-				(at 15.113 91.44 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "1eea2675-7ab8-4943-add5-150a23bc7944")
-			)
-			(table_cell "?  Evaporator Press High"
-				(exclude_from_sim no)
-				(at 15.113 93.98 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "73c69ff8-e6ea-4180-8a8b-ed749ea8645c")
-			)
-			(table_cell "AC Compressor Control Relay (DO LO)"
-				(exclude_from_sim no)
-				(at 15.113 96.52 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "0a9014a3-b12e-48a0-9813-e00f177b80bf")
-			)
-			(table_cell "Shorted to GND only in case of Peugeot 405/PARS"
-				(exclude_from_sim no)
-				(at 15.113 99.06 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "2827d025-9dae-4e61-a4bb-747daeb1d5cc")
-			)
-			(table_cell "Knock Sensor GND"
-				(exclude_from_sim no)
-				(at 15.113 101.6 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "fccb8337-c1de-4568-8a71-e9bf2b8e5dcd")
-			)
-			(table_cell "Knock Sensor Signal"
-				(exclude_from_sim no)
-				(at 15.113 104.14 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "21da56c8-570f-4cb0-b05a-0d7dde46852d")
-			)
-		)
-	)
-	(table
-		(column_count 1)
-		(border
-			(external yes)
-			(header yes)
-			(stroke
-				(width 0)
-				(type solid)
-			)
-		)
-		(separators
-			(rows yes)
-			(cols yes)
-			(stroke
-				(width 0)
-				(type solid)
-			)
-		)
-		(column_widths 59.055)
-		(row_heights 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54
-			2.54 2.54 2.54
-		)
-		(cells
-			(table_cell "Ignation Coil1 (Cyl.1, 4)(1.25)(DO LO)"
-				(exclude_from_sim no)
-				(at 15.113 109.22 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "b840414e-caf5-4bee-9ee0-62b0c5d7137e")
-			)
-			(table_cell "Stepper Motor D(-)"
-				(exclude_from_sim no)
-				(at 15.113 111.76 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "8dfd9482-5ead-4805-9dce-735f149dbb7a")
-			)
-			(table_cell "Vehicle speed sensor (Signal)"
-				(exclude_from_sim no)
-				(at 15.113 114.3 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "48fe9b80-a2d8-4015-8407-9fcae2c5e6a9")
-			)
-			(table_cell "Bi-Fuel switch (DI +)"
-				(exclude_from_sim no)
-				(at 15.113 116.84 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "35a07da5-64a3-46fb-aad6-fe64a28846ce")
-			)
-			(table_cell "NC"
-				(exclude_from_sim no)
-				(at 15.113 119.38 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "2300e585-7282-4e8c-a424-74e5cd07da2a")
-			)
-			(table_cell "NC"
-				(exclude_from_sim no)
-				(at 15.113 121.92 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "8f3ba8cd-64f7-4aee-9225-7614f9212f7b")
-			)
-			(table_cell "NC"
-				(exclude_from_sim no)
-				(at 15.113 124.46 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "5a5b5fd7-f632-4d6b-854a-014959b20761")
-			)
-			(table_cell "Gas Pressure Sensor (high) - Piezoelectric Signal"
-				(exclude_from_sim no)
-				(at 15.113 127 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "6d704771-ce70-48ad-b418-aca04ba6a282")
-			)
-			(table_cell "Gasoline Fuel Tank Level Sensor GND"
-				(exclude_from_sim no)
-				(at 15.113 129.54 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "81f2c0f0-1af6-4871-bdf2-73d9f9094196")
-			)
-			(table_cell "Gasoline Fuel Tank Level Sensor Signal"
-				(exclude_from_sim no)
-				(at 15.113 132.08 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "450bae40-c843-48a0-aab0-e950231a8dd1")
-			)
-			(table_cell "FAN Sense (Both High Low)(DI +)"
-				(exclude_from_sim no)
-				(at 15.113 134.62 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "470d3948-d8a0-47ba-8227-55287bb8c1e1")
-			)
-			(table_cell "CRK Shaft Position Sensor (Inductive) Signal A"
-				(exclude_from_sim no)
-				(at 15.113 137.16 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "3423bb7f-7f86-4ccd-bc21-03cf6e7861fa")
-			)
-			(table_cell "CRK Shaft Position Sensor (Inductive) Signal B"
-				(exclude_from_sim no)
-				(at 15.113 139.7 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "fb13aca4-98c9-4393-86df-dcefa8747c1f")
-			)
-			(table_cell "CRK Shaft Position Sensor (Inductive) Sheild"
-				(exclude_from_sim no)
-				(at 15.113 142.24 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "89f5ddf2-7e36-4667-a662-bcd8f166a611")
-			)
-			(table_cell "Knock Sensor Sheild"
-				(exclude_from_sim no)
-				(at 15.113 144.78 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "46bba65b-d9ff-4274-9818-37c8f7365a22")
-			)
-		)
-	)
 	(label "CC1"
-		(at 229.87 62.23 180)
+		(at 203.835 62.23 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7761,7 +7761,7 @@
 		(uuid "0f4f299a-4d8d-466a-a4a1-147fc0a34eda")
 	)
 	(label "1264"
-		(at 229.87 135.89 180)
+		(at 203.835 135.89 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7771,7 +7771,7 @@
 		(uuid "6666577a-d50c-439c-a512-58eadd3202a5")
 	)
 	(label "E13B"
-		(at 83.82 74.93 0)
+		(at 93.98 74.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7781,7 +7781,7 @@
 		(uuid "743fd37c-da88-47da-8f98-ed0796e2cba5")
 	)
 	(label "BB30A"
-		(at 229.87 64.77 180)
+		(at 203.835 64.77 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7791,7 +7791,7 @@
 		(uuid "a7f57472-ea97-40ff-bad2-30db3e9abc45")
 	)
 	(label "M13"
-		(at 83.82 100.33 0)
+		(at 93.98 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7801,7 +7801,7 @@
 		(uuid "aa84b7ee-137a-4325-9c00-53047f7fceb6")
 	)
 	(label "1236B"
-		(at 229.87 57.15 180)
+		(at 207.645 57.15 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7811,7 +7811,7 @@
 		(uuid "b29b2c84-dc60-4369-af38-90c4d8e3da78")
 	)
 	(label "M1"
-		(at 229.87 128.27 180)
+		(at 203.835 128.27 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7821,7 +7821,7 @@
 		(uuid "ba22cac1-5feb-4763-9f05-ad4eddda1500")
 	)
 	(label "E13D"
-		(at 229.87 59.69 180)
+		(at 203.835 59.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7832,7 +7832,7 @@
 	)
 	(hierarchical_label "B28"
 		(shape passive)
-		(at 233.68 59.69 0)
+		(at 207.645 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7843,7 +7843,7 @@
 	)
 	(hierarchical_label "B29"
 		(shape passive)
-		(at 233.68 62.23 0)
+		(at 207.645 62.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7854,7 +7854,7 @@
 	)
 	(hierarchical_label "B27"
 		(shape passive)
-		(at 233.68 57.15 0)
+		(at 207.645 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7865,7 +7865,7 @@
 	)
 	(hierarchical_label "B83"
 		(shape passive)
-		(at 233.68 128.27 0)
+		(at 207.645 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7876,7 +7876,7 @@
 	)
 	(hierarchical_label "B86"
 		(shape passive)
-		(at 233.68 135.89 0)
+		(at 207.645 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7887,7 +7887,7 @@
 	)
 	(hierarchical_label "A33"
 		(shape passive)
-		(at 80.01 74.93 180)
+		(at 90.17 74.93 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7898,7 +7898,7 @@
 	)
 	(hierarchical_label "A43"
 		(shape passive)
-		(at 80.01 100.33 180)
+		(at 90.17 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7909,7 +7909,7 @@
 	)
 	(hierarchical_label "B30"
 		(shape passive)
-		(at 233.68 64.77 0)
+		(at 207.645 64.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7920,7 +7920,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Rotary_1x3_MP")
-		(at 180.975 52.705 270)
+		(at 177.165 52.705 270)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7929,7 +7929,7 @@
 		(dnp no)
 		(uuid "041a9a06-ae14-49b6-8d33-1d46497d88d9")
 		(property "Reference" "SW3"
-			(at 180.81 41.275 90)
+			(at 177 41.275 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7937,7 +7937,7 @@
 			)
 		)
 		(property "Value" "Key Switch"
-			(at 180.81 38.1 90)
+			(at 177 38.1 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7945,7 +7945,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 172.085 52.705 0)
+			(at 168.275 52.705 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7954,7 +7954,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 169.545 52.705 0)
+			(at 165.735 52.705 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7963,7 +7963,7 @@
 			)
 		)
 		(property "Description" "Rotary switch 1x3, SP3T with mount point"
-			(at 180.975 52.705 0)
+			(at 177.165 52.705 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7972,19 +7972,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "a6c9137f-7aac-438a-a359-a6a7d0e9cc0d")
+			(uuid "bef2a8cb-cbfa-40c4-be03-f53da74b05f5")
 		)
 		(pin "2"
-			(uuid "8af92e9a-223c-4f8c-abf0-18390339715f")
+			(uuid "2b4ef0c6-ec07-44a6-a3bc-254e549e8439")
 		)
 		(pin "MP"
-			(uuid "00632188-fad4-4119-9a1f-d1b44c5b2cd7")
+			(uuid "5ca1b5fc-834e-4bcd-a55a-0c017bb8d290")
 		)
 		(pin "3"
-			(uuid "28af89a7-7aaf-42be-87c9-8943ad4960d9")
+			(uuid "88b81373-8edb-4d2b-a3f2-4b57b4476e38")
 		)
 		(pin "4"
-			(uuid "85f4e8ea-3310-4beb-be9b-c8e5449cd1fd")
+			(uuid "1237a235-b92e-4c58-986d-9f3d4030070a")
 		)
 		(instances
 			(project ""
@@ -7997,7 +7997,7 @@
 	)
 	(symbol
 		(lib_id "fab:PWR_12V")
-		(at 176.53 89.535 0)
+		(at 172.72 89.535 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8006,7 +8006,7 @@
 		(fields_autoplaced yes)
 		(uuid "2d7f6ab4-ebd2-41e3-a63e-527151b200ae")
 		(property "Reference" "#PWR0335"
-			(at 176.53 93.345 0)
+			(at 172.72 93.345 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8015,7 +8015,7 @@
 			)
 		)
 		(property "Value" "PWR_12V"
-			(at 176.53 85.09 0)
+			(at 172.72 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8023,7 +8023,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 89.535 0)
+			(at 172.72 89.535 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8032,7 +8032,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 89.535 0)
+			(at 172.72 89.535 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8041,7 +8041,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 176.53 89.535 0)
+			(at 172.72 89.535 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8050,7 +8050,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a8312b9a-a852-4ddb-b346-30655e9f4a91")
+			(uuid "4e2b41bf-d145-443a-87e8-24fbb2ac7ecc")
 		)
 		(instances
 			(project ""
@@ -8063,7 +8063,7 @@
 	)
 	(symbol
 		(lib_id "sicma_socket:Conn_01x90_3Row_Socket")
-		(at 79.502 87.63 0)
+		(at 89.662 87.63 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8072,16 +8072,17 @@
 		(dnp no)
 		(uuid "45be1402-b205-4339-8f51-733b0746382e")
 		(property "Reference" "J8"
-			(at 79.502 26.6064 0)
+			(at 89.662 26.6064 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Value" "Conn_01x90_3Row_Socket"
-			(at 73.152 88.8364 0)
+			(at 83.312 88.8364 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8091,7 +8092,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 79.502 87.63 0)
+			(at 89.662 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8100,7 +8101,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 79.502 87.63 0)
+			(at 89.662 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8109,7 +8110,7 @@
 			)
 		)
 		(property "Description" "\"Duble connector, triple row, 03x30, unit letter first pin numbering scheme (pin number form 1 to 90\""
-			(at 79.502 87.63 0)
+			(at 89.662 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8118,139 +8119,139 @@
 			)
 		)
 		(pin "1"
-			(uuid "3e1ba306-ab93-4a8b-8b01-726bdc83215b")
+			(uuid "52f001e3-9376-4109-b478-845415bf2e12")
 		)
 		(pin "2"
-			(uuid "ff39aed7-be0b-405d-93a9-9367b041d811")
+			(uuid "43836b99-f53a-4ec8-88cc-ed6c29ba25bb")
 		)
 		(pin "3"
-			(uuid "26e00771-c3fd-4fd6-a3a7-a7106f573d07")
+			(uuid "d4743db6-a2a9-4052-b0e3-5eb93c2c7d41")
 		)
 		(pin "4"
-			(uuid "d5233bcd-9a1a-4f6f-aec9-dcc5d772ecca")
+			(uuid "7706d401-9356-41d9-9e60-5eec1bcd9f87")
 		)
 		(pin "5"
-			(uuid "43973f76-262b-484e-988d-6f5f9b569e2f")
+			(uuid "933dee43-f73f-4b4c-9d7f-6cd85f44b4aa")
 		)
 		(pin "6"
-			(uuid "1097d26f-65b5-4ad7-9fc4-16c53cdcb1bd")
+			(uuid "6126a6c7-ca8f-4b45-ac18-094dc36caf9f")
 		)
 		(pin "7"
-			(uuid "1e18eb25-524b-47a7-97c2-6d348f6d86f1")
+			(uuid "60769aeb-a66f-422f-93c3-bfe8f8de7729")
 		)
 		(pin "8"
-			(uuid "b174b21c-7d15-493e-a9c3-1dfb37b53ec5")
+			(uuid "84111a8f-4c45-4f07-8a47-14ce1d687551")
 		)
 		(pin "9"
-			(uuid "91ec5ada-1a31-483c-8134-79a4791d1b55")
+			(uuid "077bb3e2-72dd-4500-a1fe-b0f71932adcc")
 		)
 		(pin "10"
-			(uuid "c112eb6d-085a-4a3e-95a0-f5718e7f60c0")
+			(uuid "f86fc7a8-42b7-4269-bbc7-302f636595a9")
 		)
 		(pin "11"
-			(uuid "40a4c662-a7ed-40ae-9857-778fd6a00c0e")
+			(uuid "b0c2fff7-245a-42f8-aa0d-5dce7bcbc819")
 		)
 		(pin "12"
-			(uuid "7d42dac1-59ed-4250-85fa-4d5ba0174102")
+			(uuid "4235b289-2f33-4f12-bc8a-5dc6f4dd75d7")
 		)
 		(pin "13"
-			(uuid "de4446fb-c313-4a3e-b4ea-6f1a091eea8e")
+			(uuid "80e99ac8-9dd3-45ba-900c-2b6712d6c951")
 		)
 		(pin "14"
-			(uuid "fedf883c-a1eb-4491-9e1a-e6a501872f90")
+			(uuid "91289941-97ee-40cd-9e7c-ab76a3ff96b8")
 		)
 		(pin "15"
-			(uuid "98f8af85-2a0b-4dce-b3ca-67a4b81ca068")
+			(uuid "37bc1ae4-63db-4e2e-b776-0972dc6eee0b")
 		)
 		(pin "31"
-			(uuid "ff9c44a9-1a43-446c-8ee9-ad57da476258")
+			(uuid "91931f82-0e06-4756-b601-c7cc83c69f68")
 		)
 		(pin "32"
-			(uuid "114926b6-bfb9-4ad5-acdf-2cbd3fb25a45")
+			(uuid "218adc53-45b7-42ec-8f60-dfd0bcbc4e54")
 		)
 		(pin "33"
-			(uuid "40824ec1-c4c4-43e6-b004-b7842ca79327")
+			(uuid "f0f6ab3d-f184-42ae-94b5-c0141be8b096")
 		)
 		(pin "34"
-			(uuid "399b986d-9f13-42ea-9c90-746095385bf9")
+			(uuid "b32014a2-831a-4d5a-8e93-9a7173fbfc7b")
 		)
 		(pin "35"
-			(uuid "496a3f79-4ed6-4d3f-8f0f-1b42e645a732")
+			(uuid "b4254cad-b187-407d-a3cc-0943e02e3949")
 		)
 		(pin "36"
-			(uuid "6aa880c9-7bba-4ffe-b3f3-67ee43bf2a2e")
+			(uuid "3e01eeca-e5c4-440e-9f16-42c7618320de")
 		)
 		(pin "37"
-			(uuid "d1a8f9fb-04f7-4a55-b163-a75be6296795")
+			(uuid "8f1243d1-1ec2-46f8-b0aa-74749244bdf6")
 		)
 		(pin "38"
-			(uuid "9b0e16d6-dca8-4ad1-85c9-559f68441743")
+			(uuid "fc02de58-0b1e-4d6d-9a8b-c3e89144808e")
 		)
 		(pin "39"
-			(uuid "89ba2e07-46d7-4d56-a33c-42e8f2b3a411")
+			(uuid "f15f77bb-dd2b-4c8a-9375-a7f6d31e2d0d")
 		)
 		(pin "40"
-			(uuid "4c3a5250-49b5-442e-a616-b76df165cd0e")
+			(uuid "093474cc-8599-4f6a-8688-12c74b08fbec")
 		)
 		(pin "41"
-			(uuid "d906b070-8237-4b0c-90cf-aeb3e59e0434")
+			(uuid "8c87e395-9915-410f-ad8b-7c934a82b352")
 		)
 		(pin "42"
-			(uuid "bfc77afc-5899-469e-8bc9-4699e56ce9a5")
+			(uuid "d4428ba7-515f-45ef-9d1e-34a1826469f2")
 		)
 		(pin "43"
-			(uuid "31326663-8668-42c2-871e-56be54fa7b7e")
+			(uuid "5bceb966-f442-4627-ab00-7f809e4e8b47")
 		)
 		(pin "44"
-			(uuid "ca97996f-95a0-458d-83f8-97df74fc3701")
+			(uuid "6855a562-d36c-4f09-8632-33a76bf40572")
 		)
 		(pin "45"
-			(uuid "fd9030a9-7d6a-40df-b4b5-4478fe80fa43")
+			(uuid "ecedac74-f1ad-4c7b-885e-64c15c542480")
 		)
 		(pin "61"
-			(uuid "7eb9129a-6065-4d40-b90a-14fbfbbe4baa")
+			(uuid "c5d13982-dc3f-4236-9886-045939be5598")
 		)
 		(pin "62"
-			(uuid "ad696748-f3d1-4979-aaa9-c1ef4dfddb8b")
+			(uuid "9cc5690f-104b-43da-b3b1-27dbc11178ca")
 		)
 		(pin "63"
-			(uuid "922402bc-efcc-4e80-9c85-1aaf47242680")
+			(uuid "1c3b6f97-c9c2-4095-8384-7f1655758fe2")
 		)
 		(pin "64"
-			(uuid "44b7a043-3e6a-4047-b97d-c112962d4c30")
+			(uuid "c0ebe764-4abd-4096-ac4c-606ab2901d7c")
 		)
 		(pin "65"
-			(uuid "24d1c37a-c949-4e8b-806b-f4982ad38e94")
+			(uuid "496349e2-bcfe-4962-9967-8276c47c6585")
 		)
 		(pin "66"
-			(uuid "88f002ba-0d3d-4ce3-9dc7-dec633efc189")
+			(uuid "ee3329a8-93e5-47cf-9331-8a0211e7d13a")
 		)
 		(pin "67"
-			(uuid "24c0c4f9-a376-4f72-9853-7b461883340f")
+			(uuid "f0f9c5f0-972a-4d10-a195-a8fa85918c7a")
 		)
 		(pin "68"
-			(uuid "7bc9203d-3d9f-4d05-9114-e5f8b5dfd92b")
+			(uuid "635e59b7-32c4-49ae-bfee-b5f61a684e0c")
 		)
 		(pin "69"
-			(uuid "84ff31b7-0542-4705-ac29-691868d906d3")
+			(uuid "131c248f-64ac-4823-b63b-88bd5adee385")
 		)
 		(pin "70"
-			(uuid "b770133c-aafa-4ed1-a740-3950a23c954b")
+			(uuid "88de9424-e8ad-4428-a20b-bdad5efe6368")
 		)
 		(pin "71"
-			(uuid "b1db354b-5929-4f2f-ba50-5223f233951b")
+			(uuid "d27ae82f-0a25-4b42-bb0a-6b37a505bf30")
 		)
 		(pin "72"
-			(uuid "f77285bd-3928-45f6-b542-94b0b934930b")
+			(uuid "b02c6343-9431-4b1e-96eb-7ab56cccc64d")
 		)
 		(pin "73"
-			(uuid "09477b75-0bcc-4561-b9e4-8ad6fdd70e9a")
+			(uuid "e146ae82-c7b9-4c23-b4cc-6c1953628121")
 		)
 		(pin "74"
-			(uuid "b2d74bd3-3de0-4eed-853f-54670a60159f")
+			(uuid "e7b50e96-ac51-48d9-9258-012cfad2a196")
 		)
 		(pin "75"
-			(uuid "8210a089-4f7a-480d-bbef-4755e7bece55")
+			(uuid "33d464a9-a9dc-47d8-bf9f-cfb602dbdafe")
 		)
 		(pin "16"
 			(uuid "0d7e333c-327c-4407-888c-30d77a3dbfa6")
@@ -8388,7 +8389,7 @@
 			(uuid "88a78c54-565f-47fc-87d1-3e0d6b4785ab")
 		)
 		(instances
-			(project "peugeot"
+			(project ""
 				(path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/c36ea827-795f-4bf9-a134-98e0d2d2efe7/de3a9c16-5d2b-45b7-8fbc-12845a2597d0/5cc377f9-fefa-4cc7-8b39-ec84d96556f1"
 					(reference "J8")
 					(unit 1)
@@ -8454,7 +8455,7 @@
 			)
 		)
 		(pin "0"
-			(uuid "8f0452b5-05ff-4615-a8da-526ee21327d0")
+			(uuid "8c81841e-ce7e-4b58-ab47-a7d061b4cc44")
 		)
 		(instances
 			(project "peugeot-ecu"
@@ -8521,13 +8522,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "252e461f-a2dd-43cd-932d-82d5638c62c1")
+			(uuid "7428df47-8781-406a-9c88-597a12e61537")
 		)
 		(pin "2"
-			(uuid "612b2cb2-9781-4a6e-acea-13aad0888a41")
+			(uuid "926472ca-6e04-45a4-bea7-9462b3922ff3")
 		)
 		(instances
-			(project "peugeot"
+			(project ""
 				(path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/c36ea827-795f-4bf9-a134-98e0d2d2efe7/de3a9c16-5d2b-45b7-8fbc-12845a2597d0/5cc377f9-fefa-4cc7-8b39-ec84d96556f1"
 					(reference "BB1")
 					(unit 1)
@@ -8591,10 +8592,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "9e08b9b1-b593-46a2-9279-69f54f2b3407")
+			(uuid "c40aa350-08be-47a2-9c7b-18ef6a8c8573")
 		)
 		(instances
-			(project "peugeot"
+			(project ""
 				(path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/c36ea827-795f-4bf9-a134-98e0d2d2efe7/de3a9c16-5d2b-45b7-8fbc-12845a2597d0/5cc377f9-fefa-4cc7-8b39-ec84d96556f1"
 					(reference "#FLG01")
 					(unit 1)
@@ -8604,7 +8605,7 @@
 	)
 	(symbol
 		(lib_id "sicma_socket:Conn_01x90_3Row_Socket")
-		(at 234.188 87.63 0)
+		(at 208.153 87.63 0)
 		(unit 2)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8612,15 +8613,16 @@
 		(dnp no)
 		(uuid "fc797a0e-b0a8-4aa1-a66f-56584ed38b85")
 		(property "Reference" "J8"
-			(at 235.712 26.797 0)
+			(at 209.677 26.797 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Value" "Conn_01x90_3Row_Socket"
-			(at 235.585 148.844 0)
+			(at 209.55 148.844 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8629,7 +8631,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 234.188 87.63 0)
+			(at 208.153 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8638,7 +8640,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 234.188 87.63 0)
+			(at 208.153 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8647,7 +8649,7 @@
 			)
 		)
 		(property "Description" "\"Duble connector, triple row, 03x30, unit letter first pin numbering scheme (pin number form 1 to 90\""
-			(at 234.188 87.63 0)
+			(at 208.153 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8791,142 +8793,142 @@
 			(uuid "43327fa9-86f5-4df1-b33c-90cacf019696")
 		)
 		(pin "16"
-			(uuid "e9cd03fa-234c-4859-9931-6e16fa024c04")
+			(uuid "db03bd9d-6ce0-401e-bb3c-f8871c5bd9fe")
 		)
 		(pin "17"
-			(uuid "3be84d47-8458-4ded-8378-d7a02cb3a61c")
+			(uuid "97a2b509-878b-4356-970e-8a67c2f39f60")
 		)
 		(pin "18"
-			(uuid "b35b0a81-85f4-46b8-a463-ee6ff954aa40")
+			(uuid "4b888612-7211-4bef-92a9-b51de51168ee")
 		)
 		(pin "19"
-			(uuid "27ee8075-00e8-4e94-ba07-3a090822a523")
+			(uuid "058dfc3f-f4a7-4f7d-8306-c4f881fd56e9")
 		)
 		(pin "20"
-			(uuid "0666a5bc-dbbe-462e-a589-f2dde0520a9b")
+			(uuid "27ce7ad1-1d19-4b95-a43c-a6ff9868b011")
 		)
 		(pin "21"
-			(uuid "a4c6c7b9-0047-47fc-a502-ee7bc041afa3")
+			(uuid "1e0298fa-ded6-4693-94ab-dede4ca8ecf4")
 		)
 		(pin "22"
-			(uuid "b3c19534-8f31-4868-aaba-157396cdbc1b")
+			(uuid "6f9fe3e4-c6ca-418d-9923-69e21168a709")
 		)
 		(pin "23"
-			(uuid "453ca326-ffc9-4bde-8191-b96becdc812e")
+			(uuid "57bada68-35da-4a37-ae9f-cee7cb62a124")
 		)
 		(pin "24"
-			(uuid "f5a3396a-7131-417c-84b3-00d8b7f03c89")
+			(uuid "aca4c4a4-23af-4f26-aec4-5e2469547012")
 		)
 		(pin "25"
-			(uuid "491bd22d-a0d8-4340-b89f-8512988b1705")
+			(uuid "960ac868-9a4b-4296-94a6-f4da0ca54e85")
 		)
 		(pin "26"
-			(uuid "156b3e8f-783d-4527-b599-12810ed38858")
+			(uuid "72a8dbfb-2acb-4e81-a098-7f938e966653")
 		)
 		(pin "27"
-			(uuid "0258c9b9-22e6-46e0-b784-034c3218e20a")
+			(uuid "2f8e03bb-aef4-4b94-83aa-26a7eb4dee2e")
 		)
 		(pin "28"
-			(uuid "b50c0538-3c79-4d9d-97f3-fd57a20213b7")
+			(uuid "79fa2491-8a7e-4188-9e5f-8acff9f03e46")
 		)
 		(pin "29"
-			(uuid "42679292-4f3b-41ff-ae0a-28a3dd9bf8af")
+			(uuid "9cdd8c64-d9e8-48c0-8e84-2047257d6b02")
 		)
 		(pin "30"
-			(uuid "34b65461-3be8-4829-9968-a1cb93872e6b")
+			(uuid "4bf3adef-4e9c-4465-984f-51ea831aec61")
 		)
 		(pin "46"
-			(uuid "bbfb257d-e4a4-45e6-b23f-b79a0f247484")
+			(uuid "50265591-1204-4901-98c4-572db0395fc3")
 		)
 		(pin "47"
-			(uuid "a0dcc0d1-9df0-4651-956a-8ebf410b2fd0")
+			(uuid "569151a5-8fe5-4b52-b697-5c68836f4af8")
 		)
 		(pin "48"
-			(uuid "7fc58b18-24e6-4cad-86f4-c34213dc144a")
+			(uuid "e2410ea9-4d18-41d5-ab05-d7b60c3ec06f")
 		)
 		(pin "49"
-			(uuid "1a3cfaf2-dfdc-41b2-8bcc-770d48338a6d")
+			(uuid "ad19bc43-85ee-44bc-a97f-de398c24f634")
 		)
 		(pin "50"
-			(uuid "dc8212e5-cdfa-413b-b6e7-31520f351627")
+			(uuid "41caff08-d543-425b-b925-2b0e825aebec")
 		)
 		(pin "51"
-			(uuid "1ef41479-5b8f-4f8b-b96d-5b8ea341ff3e")
+			(uuid "04924496-c421-41cf-81a4-4b43aebf1990")
 		)
 		(pin "52"
-			(uuid "b03b3c7f-d6be-4133-b839-14c65197c768")
+			(uuid "a54a9e2c-c8f5-475d-8db7-91c91dba971a")
 		)
 		(pin "53"
-			(uuid "09aeea83-da0b-4ff0-ac38-45f70e76169b")
+			(uuid "21a87218-bc24-4a22-8169-653f07645c26")
 		)
 		(pin "54"
-			(uuid "006c2ca2-bb47-4087-ab6f-6e343e25aecf")
+			(uuid "da853564-fe19-4bb6-a90e-1116b3cbe0ff")
 		)
 		(pin "55"
-			(uuid "93a6b147-b68a-4ba4-8674-a4b48c55d46c")
+			(uuid "2378f064-f223-4f78-b080-dbf8bbaa9bb6")
 		)
 		(pin "56"
-			(uuid "6d82663e-ae38-4bb3-9ce8-d95d012e2012")
+			(uuid "969a94d5-9ec6-40d4-8650-7403f205dcc6")
 		)
 		(pin "57"
-			(uuid "28e6669c-713b-4e29-b255-54906f1b961c")
+			(uuid "d21a3cd9-92a7-46ab-a629-14740d3fad10")
 		)
 		(pin "58"
-			(uuid "77509a40-e554-4ccf-961b-49ee2a6d984f")
+			(uuid "7440e139-ffa8-4f2d-a314-0d05b3e7f6b8")
 		)
 		(pin "59"
-			(uuid "5a10ee28-ff8f-478b-80cd-ba67af1c4b97")
+			(uuid "46bff340-936c-42bf-bb5f-bbcbaaa3b122")
 		)
 		(pin "60"
-			(uuid "3c404fde-80ab-488a-a3e4-b88f2b899843")
+			(uuid "c1aadb2a-5047-4f79-87f5-61179624d114")
 		)
 		(pin "76"
-			(uuid "65ae56c1-103c-487f-8d3f-7753459b2d8a")
+			(uuid "a975dcab-10d9-4034-838d-4b4dabc8878f")
 		)
 		(pin "77"
-			(uuid "b250040e-a049-4af2-bde2-efea6650229d")
+			(uuid "37c1e993-10ec-42fe-97d2-28f7ba8c31f9")
 		)
 		(pin "78"
-			(uuid "7f4e7452-1ad7-4b19-9f81-bdded9664dbe")
+			(uuid "a892caa4-c4ed-4578-bc62-4a6ed33ed1e6")
 		)
 		(pin "79"
-			(uuid "5ff82b24-7487-46d7-b9ea-244007a87249")
+			(uuid "66122ded-a750-4b51-8934-32ab11b06687")
 		)
 		(pin "80"
-			(uuid "4dfa3355-16b5-4ecf-ac42-ff916e284e41")
+			(uuid "13bf211b-5764-42a5-842c-8d9f66d0a7c9")
 		)
 		(pin "81"
-			(uuid "1122ebd5-18ba-4107-98fb-078addf8565b")
+			(uuid "a0cda2b6-f114-4414-909d-93e6a22ab7e0")
 		)
 		(pin "82"
-			(uuid "dbfedfb3-8fb9-4892-8bb4-8a5130c78d09")
+			(uuid "cc16f9fb-4fad-40de-a259-6ae3b4cb5fc7")
 		)
 		(pin "83"
-			(uuid "32f518db-cceb-41a8-98e6-96e921d00340")
+			(uuid "ad750724-063d-40b9-ab3a-0103fea0918c")
 		)
 		(pin "84"
-			(uuid "d29c70cb-f197-4905-9d34-b4ec00efc6f2")
+			(uuid "f833137f-02cb-4a4b-a879-f6fb20927590")
 		)
 		(pin "85"
-			(uuid "a41f1819-545b-478a-bba7-a04d7d96cc10")
+			(uuid "b0cb40ed-35fd-4d03-b121-665945ac6ae2")
 		)
 		(pin "86"
-			(uuid "d2fd752f-5f98-4242-a4b3-24d7d5609ca0")
+			(uuid "111ba046-c28e-40b4-a143-8f776900395e")
 		)
 		(pin "87"
-			(uuid "bd12f4a5-fd86-4bf2-8e71-d28b89009c58")
+			(uuid "63ca6559-41ae-41ba-a38f-18c94428b626")
 		)
 		(pin "88"
-			(uuid "e5efbb1a-4417-4ece-b46e-0de83afcc9dd")
+			(uuid "850b3714-faf7-4bcd-9df0-7e9c4b3ebf8d")
 		)
 		(pin "89"
-			(uuid "e9b0a348-6b5f-4100-8f7f-4becac8c6af1")
+			(uuid "52d108b3-5c58-486d-aebd-405cbedd651d")
 		)
 		(pin "90"
-			(uuid "195630fe-d0b6-41d4-b86b-ff439816041f")
+			(uuid "282b04fc-5183-49d3-a39c-4008f1723da4")
 		)
 		(instances
-			(project "peugeot"
+			(project ""
 				(path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/c36ea827-795f-4bf9-a134-98e0d2d2efe7/de3a9c16-5d2b-45b7-8fbc-12845a2597d0/5cc377f9-fefa-4cc7-8b39-ec84d96556f1"
 					(reference "J8")
 					(unit 2)
@@ -8936,7 +8938,7 @@
 	)
 	(symbol
 		(lib_id "Relay:DIPxx-1Axx-12xD")
-		(at 157.48 84.455 270)
+		(at 153.67 84.455 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8944,7 +8946,7 @@
 		(dnp no)
 		(uuid "fcf1e818-3286-4600-98ca-62f2b26bef98")
 		(property "Reference" "K1"
-			(at 157.4799 106.299 90)
+			(at 153.6699 106.299 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8953,7 +8955,7 @@
 			)
 		)
 		(property "Value" "Main Relay"
-			(at 157.4799 71.247 90)
+			(at 153.6699 71.247 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8961,7 +8963,7 @@
 			)
 		)
 		(property "Footprint" "Relay_THT:Relay_StandexMeder_DIP_LowProfile"
-			(at 156.21 93.345 0)
+			(at 152.4 93.345 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8971,7 +8973,7 @@
 			)
 		)
 		(property "Datasheet" "https://standexelectronics.com/wp-content/uploads/datasheet_reed_relay_DIP.pdf"
-			(at 157.48 84.455 0)
+			(at 153.67 84.455 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8980,7 +8982,7 @@
 			)
 		)
 		(property "Description" "Standex Meder DIP reed relay, SPST, Closing Contact, including diode"
-			(at 157.48 84.455 0)
+			(at 153.67 84.455 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8989,28 +8991,28 @@
 			)
 		)
 		(pin "13"
-			(uuid "af2c036e-0093-4e00-a4c0-00dc96974bdf")
+			(uuid "267e9fc5-72ae-4002-ba78-c92c29e96cd1")
 		)
 		(pin "6"
-			(uuid "608c3e42-b32a-422e-bf5a-d2e6d52ed86c")
+			(uuid "f9dac5c7-3301-45b4-917f-52770e5540c6")
 		)
 		(pin "2"
-			(uuid "0f4e58f2-a389-4ab6-99be-daa8d714bda4")
+			(uuid "8e76c27d-569d-4c3f-91ab-a805078f5eb5")
 		)
 		(pin "14"
-			(uuid "3a72d4f2-af28-4e97-8a8f-8dbf9cb6c767")
+			(uuid "ff9b988c-87a3-4272-95fb-bd665b988bd5")
 		)
 		(pin "7"
-			(uuid "50772214-8540-4124-837c-2cba5ac1d190")
+			(uuid "ab476687-d2a7-4a75-8491-e33f8ce83c34")
 		)
 		(pin "8"
-			(uuid "ad1dd993-9555-440e-b041-006d58a5cee1")
+			(uuid "df333ec3-e693-44a8-8235-c87330a3eedd")
 		)
 		(pin "1"
-			(uuid "26198a98-17d5-49c2-a068-e34567c82ac7")
+			(uuid "42135b86-8a4a-4b06-9f8c-7106f747d07f")
 		)
 		(instances
-			(project "peugeot"
+			(project ""
 				(path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/c36ea827-795f-4bf9-a134-98e0d2d2efe7/de3a9c16-5d2b-45b7-8fbc-12845a2597d0/5cc377f9-fefa-4cc7-8b39-ec84d96556f1"
 					(reference "K1")
 					(unit 1)

@@ -3620,6 +3620,256 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Interface_CAN_LIN:TJA1029TK"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -10.16 8.89 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "TJA1029TK"
+				(at 1.27 8.89 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_SON:HVSON-8-1EP_3x3mm_P0.65mm_EP1.6x2.4mm"
+				(at 0 -20.574 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.nxp.com/docs/en/data-sheet/TJA1029.pdf"
+				(at 0 -24.638 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "LIN 2.2A / SAE J2602 transceiver with TXD dominant timeout, VSON-8 (DFN-8)"
+				(at 0 -22.606 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "NXP"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "*VSON*3x3mm*P0.65mm*EP1.6*x2.4*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TJA1029TK_0_1"
+				(rectangle
+					(start -10.16 7.62)
+					(end 10.16 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TJA1029TK_1_1"
+				(pin open_collector line
+					(at -12.7 5.08 0)
+					(length 2.54)
+					(name "RXD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 2.54 0)
+					(length 2.54)
+					(name "TXD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -2.54 0)
+					(length 2.54)
+					(name "~{SLP}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 10.16 270)
+					(length 2.54)
+					(name "VBAT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "LIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Interface_CAN_LIN:TJA1051T-3"
 			(pin_names
 				(offset 1.016)
@@ -10136,6 +10386,16 @@
 	)
 	(wire
 		(pts
+			(xy 223.52 99.695) (xy 224.155 99.695)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5514d316-0449-45aa-aa22-d98f648b4aa4")
+	)
+	(wire
+		(pts
 			(xy 275.59 173.355) (xy 277.495 173.355)
 		)
 		(stroke
@@ -10273,6 +10533,16 @@
 			(type default)
 		)
 		(uuid "6b791852-1b40-4412-a923-b1633b98f07e")
+	)
+	(wire
+		(pts
+			(xy 224.155 99.695) (xy 224.155 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b9e187e-2f2d-42a1-94f0-c9e579e69581")
 	)
 	(wire
 		(pts
@@ -10996,6 +11266,16 @@
 	)
 	(wire
 		(pts
+			(xy 238.76 116.84) (xy 236.855 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e752493e-054b-4c8d-94d5-78cb848ce4ef")
+	)
+	(wire
+		(pts
 			(xy 368.935 69.215) (xy 368.935 73.66)
 		)
 		(stroke
@@ -11404,6 +11684,16 @@
 		)
 		(uuid "63a1769b-b27c-4ba5-8a07-98e5760c6e95")
 	)
+	(label "UART_RX"
+		(at 211.455 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6cb12e45-4a97-49f6-a469-0b16f67ce033")
+	)
 	(label "SWDIO"
 		(at 161.925 114.935 180)
 		(effects
@@ -11633,6 +11923,16 @@
 			(justify right bottom)
 		)
 		(uuid "c4d3fb25-3019-4925-903b-1cf696a48592")
+	)
+	(label "UART_TX"
+		(at 211.455 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c5332711-c122-428f-af04-05ca5c92a776")
 	)
 	(label "USB_D-"
 		(at 346.075 43.815 180)
@@ -12089,6 +12389,29 @@
 		)
 		(uuid "69b38725-3cbd-4cf4-8c5d-d0b9f23b7713")
 	)
+	(hierarchical_label "12V_SENSE"
+		(shape input)
+		(at 223.52 99.695 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6f980998-8412-4b88-9226-fe290b0b67f8")
+		(property "Netclass" "Default"
+			(at 223.52 100.965 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(hierarchical_label "KNOCK_1"
 		(shape input)
 		(at 86.995 160.655 180)
@@ -12143,6 +12466,17 @@
 			(justify right)
 		)
 		(uuid "7a026646-6e68-4823-a6f1-dbfa40aff9ed")
+	)
+	(hierarchical_label "LIN"
+		(shape bidirectional)
+		(at 238.76 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7bd15900-f54d-4ef4-87df-71ba533c178d")
 	)
 	(hierarchical_label "IGN10"
 		(shape output)
@@ -22864,6 +23198,96 @@
 		)
 	)
 	(symbol
+		(lib_id "Interface_CAN_LIN:TJA1029TK")
+		(at 224.155 114.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "81480e84-9c9a-43e7-9586-b65d23dce143")
+		(property "Reference" "U55"
+			(at 240.665 110.4198 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TJA1029TK"
+			(at 240.665 112.9598 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SON:HVSON-8-1EP_3x3mm_P0.65mm_EP1.6x2.4mm"
+			(at 224.155 134.874 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.nxp.com/docs/en/data-sheet/TJA1029.pdf"
+			(at 224.155 138.938 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "LIN 2.2A / SAE J2602 transceiver with TXD dominant timeout, VSON-8 (DFN-8)"
+			(at 224.155 136.906 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2dc10eb3-0868-428c-ba62-6265f486ff76")
+		)
+		(pin "4"
+			(uuid "7277c761-35b5-4b1c-ae3f-25656099b9c2")
+		)
+		(pin "2"
+			(uuid "672e6eb0-2aa8-4434-b77b-34225b541238")
+		)
+		(pin "3"
+			(uuid "eff2e951-460e-4dce-87dc-b1f00fc95b3c")
+		)
+		(pin "7"
+			(uuid "2b2210c9-8805-4fee-9f8f-7a6045e7340b")
+		)
+		(pin "5"
+			(uuid "dfd56762-d421-4b3c-9fd4-1dd5c7a6f7aa")
+		)
+		(pin "9"
+			(uuid "e195b1b4-d69f-47d0-b092-ebc6a2a94438")
+		)
+		(pin "8"
+			(uuid "e591ea25-6148-4ecd-8a4c-92711b8dd95e")
+		)
+		(pin "6"
+			(uuid "da386658-3482-443b-84eb-b68388423dfb")
+		)
+		(instances
+			(project "peugeot-ecu"
+				(path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005d99e6ee"
+					(reference "U55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 361.315 69.215 0)
 		(unit 1)
@@ -24104,6 +24528,71 @@
 			(project "peugeot"
 				(path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005d99e6ee"
 					(reference "#PWR0212")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 224.155 124.46 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c00cff14-8e9f-4141-83df-141ecab94455")
+		(property "Reference" "#PWR0332"
+			(at 224.155 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 224.282 128.8542 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 224.155 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.155 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 224.155 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ad1fca99-d576-4ede-9986-5afe1aef7aea")
+		)
+		(instances
+			(project "peugeot-ecu"
+				(path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/00000000-0000-0000-0000-00005d99e6ee"
+					(reference "#PWR0332")
 					(unit 1)
 				)
 			)
