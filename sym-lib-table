@@ -10,4 +10,5 @@
   (lib (name "vnld5090")(type "KiCad")(uri "${KIPRJMOD}/project_lib/vnld5090.kicad_sym")(options "")(descr ""))
   (lib (name "sicma_socket")(type "KiCad")(uri "${KIPRJMOD}/project_lib/sicma_socket.kicad_sym")(options "")(descr ""))
   (lib (name "Connectors")(type "KiCad")(uri "${KIPRJMOD}/Connectors.kicad_sym")(options "")(descr ""))
+  (lib (name "2026-02-06_10-34-31")(type "KiCad")(uri "/Users/samadariyan/Downloads/ul_E-L9637D013TR/KiCADv6/2026-02-06_10-34-31.kicad_sym")(options "")(descr ""))
 )

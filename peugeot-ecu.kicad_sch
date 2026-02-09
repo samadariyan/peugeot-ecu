@@ -1368,7 +1368,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.965 123.825) (xy 105.41 123.825)
+			(xy 144.78 184.785) (xy 136.525 184.785)
 		)
 		(stroke
 			(width 0)
@@ -1525,6 +1525,16 @@
 			(type default)
 		)
 		(uuid "822ddd98-1fb5-4310-bea1-2a0d39ebaa76")
+	)
+	(wire
+		(pts
+			(xy 144.78 189.865) (xy 136.525 189.865)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82657c84-b1fb-40b9-87d8-77fd5ee4bf74")
 	)
 	(wire
 		(pts
@@ -1718,7 +1728,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.965 118.745) (xy 105.41 118.745)
+			(xy 144.78 181.61) (xy 136.525 181.61)
 		)
 		(stroke
 			(width 0)
@@ -2038,7 +2048,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.965 116.84) (xy 105.41 116.84)
+			(xy 144.78 179.705) (xy 136.525 179.705)
 		)
 		(stroke
 			(width 0)
@@ -2168,6 +2178,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 191.77) (xy 136.525 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee0574e9-f9bd-43f8-8c69-f3c277bd6600")
+	)
+	(wire
+		(pts
 			(xy 215.265 83.82) (xy 225.425 83.82)
 		)
 		(stroke
@@ -2258,7 +2278,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.965 125.73) (xy 105.41 125.73)
+			(xy 144.78 186.69) (xy 136.525 186.69)
 		)
 		(stroke
 			(width 0)
@@ -2716,6 +2736,16 @@
 		)
 		(uuid "415e74c9-5f7e-49fb-b098-c767c0885d61")
 	)
+	(label "L-Line"
+		(at 264.16 139.065 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "45139bf6-a9f1-42aa-b841-bfd3ee8d3e2f")
+	)
 	(label "DIGITAL_2"
 		(at 61.595 142.24 180)
 		(effects
@@ -2836,6 +2866,16 @@
 		)
 		(uuid "5c53d84f-cff6-47ac-bf06-ec3fed1649a7")
 	)
+	(label "L-Line"
+		(at 144.78 191.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d264a2c-9060-43a8-b319-ab02a71f98df")
+	)
 	(label "AV9"
 		(at 266.7 78.105 0)
 		(effects
@@ -2907,12 +2947,12 @@
 		(uuid "61bc3d38-b277-4996-94e5-016e8cc6a1c0")
 	)
 	(label "CAN-"
-		(at 100.965 118.745 180)
+		(at 144.78 181.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "630454db-67a7-4932-94db-29f5a0939851")
 	)
@@ -3056,6 +3096,16 @@
 		)
 		(uuid "7800766f-2ca3-4dc3-b707-5f9489de9a5e")
 	)
+	(label "K-Line"
+		(at 264.16 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "79ca291c-2c70-4dd9-955e-ec032326d621")
+	)
 	(label "AT1"
 		(at 266.7 44.45 0)
 		(effects
@@ -3137,12 +3187,12 @@
 		(uuid "8841b87e-d489-4e3b-b665-e9c2c12a4497")
 	)
 	(label "CAN+"
-		(at 100.965 116.84 180)
+		(at 144.78 179.705 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "88b9ffec-f0c8-42e7-bab0-6eaabde16f06")
 	)
@@ -3257,12 +3307,12 @@
 		(uuid "a4b51e9a-9817-4a28-8e79-4fad9739bf21")
 	)
 	(label "CAN2+"
-		(at 100.965 123.825 180)
+		(at 144.78 184.785 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "a6486ea1-0019-4235-a617-66bd3ef233c6")
 	)
@@ -3307,12 +3357,12 @@
 		(uuid "af1164dc-84d5-4dc2-aa8a-088cd544e840")
 	)
 	(label "CAN2-"
-		(at 100.965 125.73 180)
+		(at 144.78 186.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "b067f7cd-7a08-4b82-917b-59985219bc1c")
 	)
@@ -3445,6 +3495,16 @@
 			(justify right bottom)
 		)
 		(uuid "c24f7460-c255-495f-b05f-52fa4d688967")
+	)
+	(label "K-Line"
+		(at 144.78 189.865 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c29cc646-9c67-4662-878c-f0d929fa24de")
 	)
 	(label "DIGITAL_5"
 		(at 61.595 147.955 180)
@@ -5140,7 +5200,7 @@
 	)
 	(sheet
 		(at 144.78 167.005)
-		(size 15.24 10.795)
+		(size 15.24 9.525)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -5164,7 +5224,7 @@
 			)
 		)
 		(property "Sheetfile" "ign4.kicad_sch"
-			(at 144.78 178.3846 0)
+			(at 144.78 177.1146 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5957,43 +6017,63 @@
 			)
 		)
 		(pin "CANH" bidirectional
-			(at 105.41 116.84 180)
+			(at 136.525 179.705 0)
 			(uuid "239401da-3b9c-41fa-92d7-88a3356ad0ab")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(pin "CANH2" bidirectional
-			(at 105.41 123.825 180)
+			(at 136.525 184.785 0)
 			(uuid "a8e6632b-fd00-4421-98c7-51cad8f6f66b")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(pin "CANL" bidirectional
-			(at 105.41 118.745 180)
+			(at 136.525 181.61 0)
 			(uuid "f709b6f7-e2a6-4aef-b766-8aae3c29c66d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(pin "CANL2" bidirectional
-			(at 105.41 125.73 180)
+			(at 136.525 186.69 0)
 			(uuid "404ed2fc-4cdf-4b2f-8bf9-ee22ef2fab68")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
+			)
+		)
+		(pin "K-Line" bidirectional
+			(at 136.525 189.865 0)
+			(uuid "151b366a-edf9-4caa-af60-52bade119726")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "L-Line" bidirectional
+			(at 136.525 191.77 0)
+			(uuid "95ebc424-051f-4e40-a8f3-1fb87f1adea6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
