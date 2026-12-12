@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "5d7885f7-09a8-4299-9940-6cc2b34fd618")
 	(paper "A4")
 	(lib_symbols
@@ -13,8 +13,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "M"
 				(at 3.81 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -24,6 +28,8 @@
 			)
 			(property "Value" "Stepper_Motor_bipolar"
 				(at 3.81 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -33,47 +39,57 @@
 			)
 			(property "Footprint" ""
 				(at 0.254 -0.254 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" "http://www.infineon.com/dgdl/Application-Note-TLE8110EE_driving_UniPolarStepperMotor_V1.1.pdf?fileId=db3a30431be39b97011be5d0aa0a00b0"
 				(at 0.254 -0.254 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "4-wire bipolar stepper motor"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "bipolar stepper motor"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "PinHeader*P2.54mm*Vertical* TerminalBlock* Motor*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "Stepper_Motor_bipolar_0_0"
@@ -249,45 +265,9 @@
 			)
 			(symbol "Stepper_Motor_bipolar_1_1"
 				(pin passive line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
 					(at -2.54 7.62 270)
 					(length 2.54)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -320,6 +300,42 @@
 						)
 					)
 				)
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(embedded_fonts no)
 		)
@@ -331,8 +347,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
 				(at 1.524 60.833 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -341,6 +361,8 @@
 			)
 			(property "Value" "Conn_01x90_3Row_Socket"
 				(at 1.397 -61.214 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -349,47 +371,57 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "\"Duble connector, triple row, 03x30, unit letter first pin numbering scheme (pin number form 1 to 90\""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "connector"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "Connector*:*_2x??_*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "Conn_01x90_3Row_Socket_1_1"
@@ -4737,7 +4769,7 @@
 		(column_count 1)
 		(border
 			(external yes)
-			(header yes)
+			(header no)
 			(stroke
 				(width 0)
 				(type solid)
@@ -4745,7 +4777,7 @@
 		)
 		(separators
 			(rows yes)
-			(cols yes)
+			(cols no)
 			(stroke
 				(width 0)
 				(type solid)
@@ -4755,10 +4787,11 @@
 		(row_heights 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54
 			2.54 2.54 2.54
 		)
+		(uuid "1a1d8200-e97e-4e5b-96d3-e3d97f63d98c")
 		(cells
-			(table_cell "Ignation Coil1 (Cyl.1, 4)(1.25)(DO LO)"
+			(table_cell "Ignation Sheild"
 				(exclude_from_sim no)
-				(at 25.4 109.22 0)
+				(at 25.4 27.94 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -4771,11 +4804,11 @@
 					)
 					(justify right)
 				)
-				(uuid "b840414e-caf5-4bee-9ee0-62b0c5d7137e")
+				(uuid "d7bf2aa3-a14a-4817-90ac-01adf34fee8f")
 			)
-			(table_cell "Stepper Motor D(-)"
+			(table_cell "Stepper Motor C(-)"
 				(exclude_from_sim no)
-				(at 25.4 111.76 0)
+				(at 25.4 30.48 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -4788,11 +4821,11 @@
 					)
 					(justify right)
 				)
-				(uuid "8dfd9482-5ead-4805-9dce-735f149dbb7a")
+				(uuid "27ca6886-3164-4c04-94a3-96a00e7b1c24")
 			)
-			(table_cell "Vehicle speed sensor Signal"
+			(table_cell "Stepper Motor B(+)"
 				(exclude_from_sim no)
-				(at 25.4 114.3 0)
+				(at 25.4 33.02 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -4805,11 +4838,11 @@
 					)
 					(justify right)
 				)
-				(uuid "48fe9b80-a2d8-4015-8407-9fcae2c5e6a9")
+				(uuid "2de1008b-b71a-428f-8166-ece9a3756765")
 			)
-			(table_cell "CNG (Bi-Fuel) Switch"
+			(table_cell "CAM Shaft Position Sensor Signal"
 				(exclude_from_sim no)
-				(at 25.4 116.84 0)
+				(at 25.4 35.56 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -4822,11 +4855,11 @@
 					)
 					(justify right)
 				)
-				(uuid "35a07da5-64a3-46fb-aad6-fe64a28846ce")
+				(uuid "efd4f132-bd38-4af1-ace7-75cf80c4d816")
 			)
-			(table_cell "NC"
+			(table_cell "Condendor Press High"
 				(exclude_from_sim no)
-				(at 25.4 119.38 0)
+				(at 25.4 38.1 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -4839,28 +4872,11 @@
 					)
 					(justify right)
 				)
-				(uuid "2300e585-7282-4e8c-a424-74e5cd07da2a")
-			)
-			(table_cell "NC"
-				(exclude_from_sim no)
-				(at 25.4 121.92 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "8f3ba8cd-64f7-4aee-9225-7614f9212f7b")
+				(uuid "0c72f658-fba8-45b6-82ad-c043a732106e")
 			)
 			(table_cell "NC"
 				(exclude_from_sim no)
-				(at 25.4 124.46 0)
+				(at 25.4 40.64 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -4873,11 +4889,11 @@
 					)
 					(justify right)
 				)
-				(uuid "5a5b5fd7-f632-4d6b-854a-014959b20761")
+				(uuid "8801cc05-dca9-4f95-90e1-b92f81e1a202")
 			)
-			(table_cell "Gas Pressure Sensor (high) - Piezoelectric Signal"
+			(table_cell "NC"
 				(exclude_from_sim no)
-				(at 25.4 127 0)
+				(at 25.4 43.18 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -4890,11 +4906,11 @@
 					)
 					(justify right)
 				)
-				(uuid "6d704771-ce70-48ad-b418-aca04ba6a282")
+				(uuid "bd8d7303-57c2-40f7-afe4-757837bfec76")
 			)
-			(table_cell "Gasoline Fuel Tank Level Sensor Ground"
+			(table_cell "NC"
 				(exclude_from_sim no)
-				(at 25.4 129.54 0)
+				(at 25.4 45.72 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -4907,11 +4923,11 @@
 					)
 					(justify right)
 				)
-				(uuid "81f2c0f0-1af6-4871-bdf2-73d9f9094196")
+				(uuid "fb9b52d6-bf36-4f01-88e5-b585ca9f3ae8")
 			)
-			(table_cell "Gasoline Fuel Tank Level Sensor Signal"
+			(table_cell "Eng. Coolant Temperature Sensor Ground"
 				(exclude_from_sim no)
-				(at 25.4 132.08 0)
+				(at 25.4 48.26 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -4924,11 +4940,11 @@
 					)
 					(justify right)
 				)
-				(uuid "450bae40-c843-48a0-aab0-e950231a8dd1")
+				(uuid "58a7af34-27a5-4475-bc43-bb983e31635b")
 			)
-			(table_cell "FAN Sense (Both High Low)"
+			(table_cell "Gas Rack/Tank Sensors Supply"
 				(exclude_from_sim no)
-				(at 25.4 134.62 0)
+				(at 25.4 50.8 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -4941,11 +4957,11 @@
 					)
 					(justify right)
 				)
-				(uuid "470d3948-d8a0-47ba-8227-55287bb8c1e1")
+				(uuid "8236cf1f-65d6-40f0-bcd5-1a1775aaaa2f")
 			)
-			(table_cell "CRK Shaft Position Sensor (VR) Signal A"
+			(table_cell "Gas Rack Temp/Press Sensor - Pressure Signal"
 				(exclude_from_sim no)
-				(at 25.4 137.16 0)
+				(at 25.4 53.34 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -4958,11 +4974,11 @@
 					)
 					(justify right)
 				)
-				(uuid "3423bb7f-7f86-4ccd-bc21-03cf6e7861fa")
+				(uuid "4739354a-847d-4983-b9df-4ff261984512")
 			)
-			(table_cell "CRK Shaft Position Sensor (VR) Signal B"
+			(table_cell "Gas Rack Temp/Press Sensor - Ground"
 				(exclude_from_sim no)
-				(at 25.4 139.7 0)
+				(at 25.4 55.88 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -4975,11 +4991,11 @@
 					)
 					(justify right)
 				)
-				(uuid "fb13aca4-98c9-4393-86df-dcefa8747c1f")
+				(uuid "ef3d96b6-c8a8-4843-82ba-db5c0607347a")
 			)
-			(table_cell "CRK Shaft Position Sensor (VR) Sheild"
+			(table_cell "Throttle Position Sensor Ground"
 				(exclude_from_sim no)
-				(at 25.4 142.24 0)
+				(at 25.4 58.42 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -4992,11 +5008,11 @@
 					)
 					(justify right)
 				)
-				(uuid "89f5ddf2-7e36-4667-a662-bcd8f166a611")
+				(uuid "46557c31-fb34-46a0-8af3-ff7f970d7821")
 			)
-			(table_cell "Knock Sensor Sheild"
+			(table_cell "Throttle Position Sensor Supply"
 				(exclude_from_sim no)
-				(at 25.4 144.78 0)
+				(at 25.4 60.96 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5009,7 +5025,24 @@
 					)
 					(justify right)
 				)
-				(uuid "46bba65b-d9ff-4274-9818-37c8f7365a22")
+				(uuid "17c8ff20-79a7-439a-9694-65b75796a2d7")
+			)
+			(table_cell "Throttle Position Sensor Signal"
+				(exclude_from_sim no)
+				(at 25.4 63.5 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "3efd875e-2025-41bc-84b4-e669e12d1b91")
 			)
 		)
 	)
@@ -5035,6 +5068,7 @@
 		(row_heights 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54
 			2.54 2.54 2.54
 		)
+		(uuid "2d21d5c7-9197-4cac-931a-c0b586297646")
 		(cells
 			(table_cell "CAN_LOW"
 				(exclude_from_sim no)
@@ -5315,10 +5349,11 @@
 		(row_heights 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54
 			2.54 2.54 2.54
 		)
+		(uuid "3861db11-78b1-4330-8fca-1edca2052a68")
 		(cells
-			(table_cell "TMAP sensor Ground"
+			(table_cell "Ignation Coil1 (Cyl.1, 4)(1.25)(DO LO)"
 				(exclude_from_sim no)
-				(at 213.36 27.94 0)
+				(at 25.4 109.22 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5329,13 +5364,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify right)
 				)
-				(uuid "d7bf2aa3-a14a-4817-90ac-01adf34fee8f")
+				(uuid "b840414e-caf5-4bee-9ee0-62b0c5d7137e")
 			)
-			(table_cell "TMAP sensor Temperature Signal"
+			(table_cell "Stepper Motor D(-)"
 				(exclude_from_sim no)
-				(at 213.36 30.48 0)
+				(at 25.4 111.76 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5346,13 +5381,47 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify right)
 				)
-				(uuid "27ca6886-3164-4c04-94a3-96a00e7b1c24")
+				(uuid "8dfd9482-5ead-4805-9dce-735f149dbb7a")
+			)
+			(table_cell "Vehicle speed sensor Signal"
+				(exclude_from_sim no)
+				(at 25.4 114.3 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "48fe9b80-a2d8-4015-8407-9fcae2c5e6a9")
+			)
+			(table_cell "CNG (Bi-Fuel) Switch"
+				(exclude_from_sim no)
+				(at 25.4 116.84 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "35a07da5-64a3-46fb-aad6-fe64a28846ce")
 			)
 			(table_cell "NC"
 				(exclude_from_sim no)
-				(at 213.36 33.02 0)
+				(at 25.4 119.38 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5363,13 +5432,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify right)
 				)
-				(uuid "2de1008b-b71a-428f-8166-ece9a3756765")
+				(uuid "2300e585-7282-4e8c-a424-74e5cd07da2a")
 			)
-			(table_cell "CNG Fuel Tank Press. PWM Out"
+			(table_cell "NC"
 				(exclude_from_sim no)
-				(at 213.36 35.56 0)
+				(at 25.4 121.92 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5380,13 +5449,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify right)
 				)
-				(uuid "efd4f132-bd38-4af1-ace7-75cf80c4d816")
+				(uuid "8f3ba8cd-64f7-4aee-9225-7614f9212f7b")
 			)
-			(table_cell "Fan High Output"
+			(table_cell "NC"
 				(exclude_from_sim no)
-				(at 213.36 38.1 0)
+				(at 25.4 124.46 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5397,13 +5466,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify right)
 				)
-				(uuid "0c72f658-fba8-45b6-82ad-c043a732106e")
+				(uuid "5a5b5fd7-f632-4d6b-854a-014959b20761")
 			)
-			(table_cell "Upstream Oxygen Sensor Ground"
+			(table_cell "Gas Pressure Sensor (high) - Piezoelectric Signal"
 				(exclude_from_sim no)
-				(at 213.36 40.64 0)
+				(at 25.4 127 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5414,13 +5483,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify right)
 				)
-				(uuid "8801cc05-dca9-4f95-90e1-b92f81e1a202")
+				(uuid "6d704771-ce70-48ad-b418-aca04ba6a282")
 			)
-			(table_cell "Shut off valve at Gas Regulator Out"
+			(table_cell "Gasoline Fuel Tank Level Sensor Ground"
 				(exclude_from_sim no)
-				(at 213.36 43.18 0)
+				(at 25.4 129.54 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5431,13 +5500,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify right)
 				)
-				(uuid "bd8d7303-57c2-40f7-afe4-757837bfec76")
+				(uuid "81f2c0f0-1af6-4871-bdf2-73d9f9094196")
 			)
-			(table_cell "Shut off valve on Tank Output"
+			(table_cell "Gasoline Fuel Tank Level Sensor Signal"
 				(exclude_from_sim no)
-				(at 213.36 45.72 0)
+				(at 25.4 132.08 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5448,13 +5517,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify right)
 				)
-				(uuid "fb9b52d6-bf36-4f01-88e5-b585ca9f3ae8")
+				(uuid "450bae40-c843-48a0-aab0-e950231a8dd1")
 			)
-			(table_cell "Hot Warning Lamp Out"
+			(table_cell "FAN Sense (Both High Low)"
 				(exclude_from_sim no)
-				(at 213.36 48.26 0)
+				(at 25.4 134.62 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5465,13 +5534,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify right)
 				)
-				(uuid "58a7af34-27a5-4475-bc43-bb983e31635b")
+				(uuid "470d3948-d8a0-47ba-8227-55287bb8c1e1")
 			)
-			(table_cell "Canistor Purge Solenoid valve Out"
+			(table_cell "CRK Shaft Position Sensor (VR) Signal A"
 				(exclude_from_sim no)
-				(at 213.36 50.8 0)
+				(at 25.4 137.16 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5482,13 +5551,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify right)
 				)
-				(uuid "8236cf1f-65d6-40f0-bcd5-1a1775aaaa2f")
+				(uuid "3423bb7f-7f86-4ccd-bc21-03cf6e7861fa")
 			)
-			(table_cell "Check Engine Lamp Out"
+			(table_cell "CRK Shaft Position Sensor (VR) Signal B"
 				(exclude_from_sim no)
-				(at 213.36 53.34 0)
+				(at 25.4 139.7 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5499,13 +5568,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify right)
 				)
-				(uuid "4739354a-847d-4983-b9df-4ff261984512")
+				(uuid "fb13aca4-98c9-4393-86df-dcefa8747c1f")
 			)
-			(table_cell "Main Relay Output"
+			(table_cell "CRK Shaft Position Sensor (VR) Sheild"
 				(exclude_from_sim no)
-				(at 213.36 55.88 0)
+				(at 25.4 142.24 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5516,13 +5585,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify right)
 				)
-				(uuid "ef3d96b6-c8a8-4843-82ba-db5c0607347a")
+				(uuid "89f5ddf2-7e36-4667-a662-bcd8f166a611")
 			)
-			(table_cell "Chassis Ground (2.0)"
+			(table_cell "Knock Sensor Sheild"
 				(exclude_from_sim no)
-				(at 213.36 58.42 0)
+				(at 25.4 144.78 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5533,43 +5602,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify right)
 				)
-				(uuid "46557c31-fb34-46a0-8af3-ff7f970d7821")
-			)
-			(table_cell "Ignition key Input(0.5)"
-				(exclude_from_sim no)
-				(at 213.36 60.96 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-				(uuid "17c8ff20-79a7-439a-9694-65b75796a2d7")
-			)
-			(table_cell "Battery terminal +12v In (1.0)"
-				(exclude_from_sim no)
-				(at 213.36 63.5 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-				(uuid "3efd875e-2025-41bc-84b4-e669e12d1b91")
+				(uuid "46bba65b-d9ff-4274-9818-37c8f7365a22")
 			)
 		)
 	)
@@ -5595,6 +5630,288 @@
 		(row_heights 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54
 			2.54 2.54 2.54
 		)
+		(uuid "4b7ff972-0653-43e2-ba79-32bab1a327a8")
+		(cells
+			(table_cell "Ignation Coil2 (Cyl.2, 3)(1.25) Output"
+				(exclude_from_sim no)
+				(at 25.4 68.58 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "89354454-7397-4b3f-8aec-9af504bec624")
+			)
+			(table_cell "Stepper Motor A(+)"
+				(exclude_from_sim no)
+				(at 25.4 71.12 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "3111f247-826c-40c0-bfaf-ab78312fc3d6")
+			)
+			(table_cell "Chassis (Ground) (2.0)(E13B)"
+				(exclude_from_sim no)
+				(at 25.4 73.66 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "c6f07ed8-a151-408e-a5e0-bd7555d9c3e7")
+			)
+			(table_cell "CAM Shaft Position Sensor Ground"
+				(exclude_from_sim no)
+				(at 25.4 76.2 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "9596457a-9645-430b-90d4-0974d096765a")
+			)
+			(table_cell "NC"
+				(exclude_from_sim no)
+				(at 25.4 78.74 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "8160384b-a440-43ee-879d-69d997d34aad")
+			)
+			(table_cell "NC"
+				(exclude_from_sim no)
+				(at 25.4 81.28 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "5d762cd5-5272-430c-8f6c-3bbe0237b392")
+			)
+			(table_cell "NC"
+				(exclude_from_sim no)
+				(at 25.4 83.82 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "e05352f8-3d27-4f6a-b32d-440637a777e9")
+			)
+			(table_cell "Gas Tank Pressure Sensor (Piezoelectric) Ground"
+				(exclude_from_sim no)
+				(at 25.4 86.36 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "42b7e29a-6864-464c-a028-08141fbb849e")
+			)
+			(table_cell "Gas Rack Temp/Press Sensor - Temperature Signal"
+				(exclude_from_sim no)
+				(at 25.4 88.9 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "dd0e5767-7d96-48bd-b36d-a7343bd4f286")
+			)
+			(table_cell "Engine Coolant Temperature Sensor Signal"
+				(exclude_from_sim no)
+				(at 25.4 91.44 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "1eea2675-7ab8-4943-add5-150a23bc7944")
+			)
+			(table_cell "3  State Pressure Switch"
+				(exclude_from_sim no)
+				(at 25.4 93.98 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "73c69ff8-e6ea-4180-8a8b-ed749ea8645c")
+			)
+			(table_cell "AC Compressor Control Relay Output"
+				(exclude_from_sim no)
+				(at 25.4 96.52 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "0a9014a3-b12e-48a0-9813-e00f177b80bf")
+			)
+			(table_cell "Shorted to GND only in case of Peugeot 405/PARS(M13)"
+				(exclude_from_sim no)
+				(at 25.4 99.06 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "2827d025-9dae-4e61-a4bb-747daeb1d5cc")
+			)
+			(table_cell "Knock Sensor GND"
+				(exclude_from_sim no)
+				(at 25.4 101.6 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "fccb8337-c1de-4568-8a71-e9bf2b8e5dcd")
+			)
+			(table_cell "Knock Sensor Signal"
+				(exclude_from_sim no)
+				(at 25.4 104.14 0)
+				(size 59.055 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+				(uuid "21da56c8-570f-4cb0-b05a-0d7dde46852d")
+			)
+		)
+	)
+	(table
+		(column_count 1)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 59.055)
+		(row_heights 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54
+			2.54 2.54 2.54
+		)
+		(uuid "5574fe32-d886-4df6-bfad-a1f9d2860892")
 		(cells
 			(table_cell "TMAP sensor Pressure Signal"
 				(exclude_from_sim no)
@@ -5875,10 +6192,11 @@
 		(row_heights 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54
 			2.54 2.54 2.54
 		)
+		(uuid "a9256bb7-55ec-4187-a106-eb092effcf3c")
 		(cells
-			(table_cell "Ignation Coil2 (Cyl.2, 3)(1.25) Output"
+			(table_cell "TMAP sensor Ground"
 				(exclude_from_sim no)
-				(at 25.4 68.58 0)
+				(at 213.36 27.94 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -5889,293 +6207,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
-				)
-				(uuid "89354454-7397-4b3f-8aec-9af504bec624")
-			)
-			(table_cell "Stepper Motor A(+)"
-				(exclude_from_sim no)
-				(at 25.4 71.12 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "3111f247-826c-40c0-bfaf-ab78312fc3d6")
-			)
-			(table_cell "Chassis (Ground) (2.0)(E13B)"
-				(exclude_from_sim no)
-				(at 25.4 73.66 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "c6f07ed8-a151-408e-a5e0-bd7555d9c3e7")
-			)
-			(table_cell "CAM Shaft Position Sensor Ground"
-				(exclude_from_sim no)
-				(at 25.4 76.2 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "9596457a-9645-430b-90d4-0974d096765a")
-			)
-			(table_cell "NC"
-				(exclude_from_sim no)
-				(at 25.4 78.74 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "8160384b-a440-43ee-879d-69d997d34aad")
-			)
-			(table_cell "NC"
-				(exclude_from_sim no)
-				(at 25.4 81.28 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "5d762cd5-5272-430c-8f6c-3bbe0237b392")
-			)
-			(table_cell "NC"
-				(exclude_from_sim no)
-				(at 25.4 83.82 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "e05352f8-3d27-4f6a-b32d-440637a777e9")
-			)
-			(table_cell "Gas Tank Pressure Sensor (Piezoelectric) Ground"
-				(exclude_from_sim no)
-				(at 25.4 86.36 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "42b7e29a-6864-464c-a028-08141fbb849e")
-			)
-			(table_cell "Gas Rack Temp/Press Sensor - Temperature Signal"
-				(exclude_from_sim no)
-				(at 25.4 88.9 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "dd0e5767-7d96-48bd-b36d-a7343bd4f286")
-			)
-			(table_cell "Engine Coolant Temperature Sensor Signal"
-				(exclude_from_sim no)
-				(at 25.4 91.44 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "1eea2675-7ab8-4943-add5-150a23bc7944")
-			)
-			(table_cell "3  State Pressure Switch"
-				(exclude_from_sim no)
-				(at 25.4 93.98 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "73c69ff8-e6ea-4180-8a8b-ed749ea8645c")
-			)
-			(table_cell "AC Compressor Control Relay Output"
-				(exclude_from_sim no)
-				(at 25.4 96.52 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "0a9014a3-b12e-48a0-9813-e00f177b80bf")
-			)
-			(table_cell "Shorted to GND only in case of Peugeot 405/PARS(M13)"
-				(exclude_from_sim no)
-				(at 25.4 99.06 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "2827d025-9dae-4e61-a4bb-747daeb1d5cc")
-			)
-			(table_cell "Knock Sensor GND"
-				(exclude_from_sim no)
-				(at 25.4 101.6 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "fccb8337-c1de-4568-8a71-e9bf2b8e5dcd")
-			)
-			(table_cell "Knock Sensor Signal"
-				(exclude_from_sim no)
-				(at 25.4 104.14 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-				(uuid "21da56c8-570f-4cb0-b05a-0d7dde46852d")
-			)
-		)
-	)
-	(table
-		(column_count 1)
-		(border
-			(external yes)
-			(header no)
-			(stroke
-				(width 0)
-				(type solid)
-			)
-		)
-		(separators
-			(rows yes)
-			(cols no)
-			(stroke
-				(width 0)
-				(type solid)
-			)
-		)
-		(column_widths 59.055)
-		(row_heights 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54
-			2.54 2.54 2.54
-		)
-		(cells
-			(table_cell "Ignation Sheild"
-				(exclude_from_sim no)
-				(at 25.4 27.94 0)
-				(size 59.055 2.54)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
+					(justify left)
 				)
 				(uuid "d7bf2aa3-a14a-4817-90ac-01adf34fee8f")
 			)
-			(table_cell "Stepper Motor C(-)"
+			(table_cell "TMAP sensor Temperature Signal"
 				(exclude_from_sim no)
-				(at 25.4 30.48 0)
+				(at 213.36 30.48 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6186,13 +6224,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 				(uuid "27ca6886-3164-4c04-94a3-96a00e7b1c24")
 			)
-			(table_cell "Stepper Motor B(+)"
+			(table_cell "NC"
 				(exclude_from_sim no)
-				(at 25.4 33.02 0)
+				(at 213.36 33.02 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6203,13 +6241,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 				(uuid "2de1008b-b71a-428f-8166-ece9a3756765")
 			)
-			(table_cell "CAM Shaft Position Sensor Signal"
+			(table_cell "CNG Fuel Tank Press. PWM Out"
 				(exclude_from_sim no)
-				(at 25.4 35.56 0)
+				(at 213.36 35.56 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6220,13 +6258,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 				(uuid "efd4f132-bd38-4af1-ace7-75cf80c4d816")
 			)
-			(table_cell "Condendor Press High"
+			(table_cell "Fan High Output"
 				(exclude_from_sim no)
-				(at 25.4 38.1 0)
+				(at 213.36 38.1 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6237,13 +6275,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 				(uuid "0c72f658-fba8-45b6-82ad-c043a732106e")
 			)
-			(table_cell "NC"
+			(table_cell "Upstream Oxygen Sensor Ground"
 				(exclude_from_sim no)
-				(at 25.4 40.64 0)
+				(at 213.36 40.64 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6254,13 +6292,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 				(uuid "8801cc05-dca9-4f95-90e1-b92f81e1a202")
 			)
-			(table_cell "NC"
+			(table_cell "Shut off valve at Gas Regulator Out"
 				(exclude_from_sim no)
-				(at 25.4 43.18 0)
+				(at 213.36 43.18 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6271,13 +6309,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 				(uuid "bd8d7303-57c2-40f7-afe4-757837bfec76")
 			)
-			(table_cell "NC"
+			(table_cell "Shut off valve on Tank Output"
 				(exclude_from_sim no)
-				(at 25.4 45.72 0)
+				(at 213.36 45.72 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6288,13 +6326,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 				(uuid "fb9b52d6-bf36-4f01-88e5-b585ca9f3ae8")
 			)
-			(table_cell "Eng. Coolant Temperature Sensor Ground"
+			(table_cell "Hot Warning Lamp Out"
 				(exclude_from_sim no)
-				(at 25.4 48.26 0)
+				(at 213.36 48.26 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6305,13 +6343,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 				(uuid "58a7af34-27a5-4475-bc43-bb983e31635b")
 			)
-			(table_cell "Gas Rack/Tank Sensors Supply"
+			(table_cell "Canistor Purge Solenoid valve Out"
 				(exclude_from_sim no)
-				(at 25.4 50.8 0)
+				(at 213.36 50.8 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6322,13 +6360,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 				(uuid "8236cf1f-65d6-40f0-bcd5-1a1775aaaa2f")
 			)
-			(table_cell "Gas Rack Temp/Press Sensor - Pressure Signal"
+			(table_cell "Check Engine Lamp Out"
 				(exclude_from_sim no)
-				(at 25.4 53.34 0)
+				(at 213.36 53.34 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6339,13 +6377,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 				(uuid "4739354a-847d-4983-b9df-4ff261984512")
 			)
-			(table_cell "Gas Rack Temp/Press Sensor - Ground"
+			(table_cell "Main Relay Output"
 				(exclude_from_sim no)
-				(at 25.4 55.88 0)
+				(at 213.36 55.88 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6356,13 +6394,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 				(uuid "ef3d96b6-c8a8-4843-82ba-db5c0607347a")
 			)
-			(table_cell "Throttle Position Sensor Ground"
+			(table_cell "Chassis Ground (2.0)"
 				(exclude_from_sim no)
-				(at 25.4 58.42 0)
+				(at 213.36 58.42 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6373,13 +6411,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 				(uuid "46557c31-fb34-46a0-8af3-ff7f970d7821")
 			)
-			(table_cell "Throttle Position Sensor Supply"
+			(table_cell "Ignition key Input(0.5)"
 				(exclude_from_sim no)
-				(at 25.4 60.96 0)
+				(at 213.36 60.96 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6390,13 +6428,13 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 				(uuid "17c8ff20-79a7-439a-9694-65b75796a2d7")
 			)
-			(table_cell "Throttle Position Sensor Signal"
+			(table_cell "Battery terminal +12v In (1.0)"
 				(exclude_from_sim no)
-				(at 25.4 63.5 0)
+				(at 213.36 63.5 0)
 				(size 59.055 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -6407,7 +6445,7 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 				(uuid "3efd875e-2025-41bc-84b4-e669e12d1b91")
 			)
@@ -6501,23 +6539,29 @@
 		(lib_id "Motor:Stepper_Motor_bipolar")
 		(at 154.94 74.93 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "49e293ef-e7b0-4916-9136-e89b12b98ce8")
 		(property "Reference" "M1"
 			(at 159.385 72.809 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Value" "Stepper Motor"
 			(at 158.75 74.714 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6527,33 +6571,41 @@
 		)
 		(property "Footprint" ""
 			(at 155.194 75.184 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" "http://www.infineon.com/dgdl/Application-Note-TLE8110EE_driving_UniPolarStepperMotor_V1.1.pdf?fileId=db3a30431be39b97011be5d0aa0a00b0"
 			(at 155.194 75.184 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "4-wire bipolar stepper motor"
 			(at 154.94 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Unit Tag" "1225"
 			(at 154.94 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6573,7 +6625,7 @@
 			(uuid "dc39694c-1f55-499a-a6eb-24716bc794f2")
 		)
 		(instances
-			(project ""
+			(project "peugeot-ecu"
 				(path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/c36ea827-795f-4bf9-a134-98e0d2d2efe7/de3a9c16-5d2b-45b7-8fbc-12845a2597d0/614c3a61-c5b2-4cb7-8c48-b40afd9602e4"
 					(reference "M1")
 					(unit 1)
@@ -6585,54 +6637,66 @@
 		(lib_id "sicma_socket:Conn_01x90_3Row_Socket")
 		(at 208.153 87.63 0)
 		(unit 2)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "cde7d092-29dc-4dce-a132-5943922e02f2")
 		(property "Reference" "J10"
 			(at 209.677 26.797 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "Conn_01x90_3Row_Socket"
 			(at 209.55 148.844 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" ""
 			(at 208.153 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 208.153 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "\"Duble connector, triple row, 03x30, unit letter first pin numbering scheme (pin number form 1 to 90\""
 			(at 208.153 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -6906,7 +6970,7 @@
 			(uuid "233683f8-037b-4f89-bbd2-f8558bafa522")
 		)
 		(instances
-			(project ""
+			(project "peugeot-ecu"
 				(path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/c36ea827-795f-4bf9-a134-98e0d2d2efe7/de3a9c16-5d2b-45b7-8fbc-12845a2597d0/614c3a61-c5b2-4cb7-8c48-b40afd9602e4"
 					(reference "J10")
 					(unit 2)
@@ -6919,56 +6983,68 @@
 		(at 89.662 87.63 0)
 		(mirror y)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "ceaa76da-5e7d-4724-ba0d-3519db6ee8c8")
 		(property "Reference" "J10"
 			(at 89.662 26.6064 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Value" "Conn_01x90_3Row_Socket"
 			(at 83.312 88.8364 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" ""
 			(at 89.662 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 89.662 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "\"Duble connector, triple row, 03x30, unit letter first pin numbering scheme (pin number form 1 to 90\""
 			(at 89.662 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -7242,7 +7318,7 @@
 			(uuid "88a78c54-565f-47fc-87d1-3e0d6b4785ab")
 		)
 		(instances
-			(project ""
+			(project "peugeot-ecu"
 				(path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/c36ea827-795f-4bf9-a134-98e0d2d2efe7/de3a9c16-5d2b-45b7-8fbc-12845a2597d0/614c3a61-c5b2-4cb7-8c48-b40afd9602e4"
 					(reference "J10")
 					(unit 1)

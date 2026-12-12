@@ -1,0 +1,2668 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "5863fe39-1673-45f6-9944-6685d51d87b5")
+	(paper "A3")
+	(title_block
+		(title "l9779wd-spi")
+		(date "2026-02-25")
+	)
+	(lib_symbols
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "L9779WD-SPI-F:L9779WD-SPI"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 27.94 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "L9779WD-SPI"
+				(at 27.94 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "HIQUAD-64_STM"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.st.com/resource/en/datasheet/l9779wd-spi.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "L9779WD-SPI"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "HIQUAD-64_STM"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "L9779WD-SPI_1_1"
+				(polyline
+					(pts
+						(xy 7.62 7.62) (xy 7.62 -88.9)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -88.9) (xy 48.26 -88.9)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 48.26 7.62) (xy 7.62 7.62)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 48.26 -88.9) (xy 48.26 7.62)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at 0 -5.08 0)
+					(length 7.62)
+					(name "CP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -76.2 180)
+					(length 7.62)
+					(name "RST"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -60.96 0)
+					(length 7.62)
+					(name "VRSP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -58.42 0)
+					(length 7.62)
+					(name "VRSN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -27.94 180)
+					(length 7.62)
+					(name "OUT_VRS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -81.28 180)
+					(length 7.62)
+					(name "VTRK1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -83.82 180)
+					(length 7.62)
+					(name "VTRK2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -50.8 0)
+					(length 7.62)
+					(name "KEY_ON"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -66.04 180)
+					(length 7.62)
+					(name "OUTA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -22.86 0)
+					(length 7.62)
+					(name "IGNI4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -20.32 0)
+					(length 7.62)
+					(name "IGNI3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -68.58 180)
+					(length 7.62)
+					(name "OUTB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -71.12 180)
+					(length 7.62)
+					(name "OUTC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -17.78 0)
+					(length 7.62)
+					(name "IGNI2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -15.24 0)
+					(length 7.62)
+					(name "IGNI1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -73.66 180)
+					(length 7.62)
+					(name "OUTD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -7.62 180)
+					(length 7.62)
+					(name "IGN1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -22.86 180)
+					(length 7.62)
+					(name "MRD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -55.88 180)
+					(length 7.62)
+					(name "OUT16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -35.56 180)
+					(length 7.62)
+					(name "OUT3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -38.1 180)
+					(length 7.62)
+					(name "OUT4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -45.72 180)
+					(length 7.62)
+					(name "OUT7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -48.26 180)
+					(length 7.62)
+					(name "OUT13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -50.8 180)
+					(length 7.62)
+					(name "OUT14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -58.42 180)
+					(length 7.62)
+					(name "OUT17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -43.18 0)
+					(length 7.62)
+					(name "IN7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -40.64 0)
+					(length 7.62)
+					(name "IN6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -38.1 0)
+					(length 7.62)
+					(name "IN5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -35.56 0)
+					(length 7.62)
+					(name "IN4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -33.02 0)
+					(length 7.62)
+					(name "IN3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 0 -76.2 0)
+					(length 7.62)
+					(name "WDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -27.94 0)
+					(length 7.62)
+					(name "IN1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -63.5 180)
+					(length 7.62)
+					(name "OUT20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 0 -68.58 0)
+					(length 7.62)
+					(name "CAN_L"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "41"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 0 -66.04 0)
+					(length 7.62)
+					(name "CAN_H"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "42"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 2.54 180)
+					(length 7.62)
+					(name "CAN_RX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "43"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 0 0)
+					(length 7.62)
+					(name "CAN_TX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "44"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 0 -73.66 0)
+					(length 7.62)
+					(name "K_LINE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "45"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -20.32 180)
+					(length 7.62)
+					(name "K_RX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "46"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -48.26 0)
+					(length 7.62)
+					(name "K_TX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "47"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -30.48 0)
+					(length 7.62)
+					(name "IN2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "48"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -53.34 0)
+					(length 7.62)
+					(name "PWM_(IN8)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "49"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -10.16 0)
+					(length 7.62)
+					(name "DIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "50"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -55.88 0)
+					(length 7.62)
+					(name "SCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "51"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -2.54 180)
+					(length 7.62)
+					(name "DO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "52"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -7.62 0)
+					(length 7.62)
+					(name "CS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "53"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -53.34 180)
+					(length 7.62)
+					(name "OUT15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "54"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -60.96 180)
+					(length 7.62)
+					(name "OUT18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "55"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -43.18 180)
+					(length 7.62)
+					(name "OUT6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "56"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -40.64 180)
+					(length 7.62)
+					(name "OUT5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "57"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -30.48 180)
+					(length 7.62)
+					(name "OUT1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "60"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -33.02 180)
+					(length 7.62)
+					(name "OUT2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "61"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -10.16 180)
+					(length 7.62)
+					(name "IGN2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "62"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -12.7 180)
+					(length 7.62)
+					(name "IGN3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "63"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -15.24 180)
+					(length 7.62)
+					(name "IGN4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "64"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -71.12 0)
+					(length 7.62)
+					(name "EPAD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "EPAD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "L9779WD-SPI_2_1"
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 -30.48)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -30.48) (xy 33.02 -30.48)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 5.08) (xy 7.62 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 -30.48) (xy 33.02 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 0)
+					(length 7.62)
+					(name "VDD_G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -10.16 0)
+					(length 7.62)
+					(name "VDD5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 0 0)
+					(length 7.62)
+					(name "V3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -2.54 0)
+					(length 7.62)
+					(name "VB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 0 -12.7 0)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 0 -17.78 0)
+					(length 7.62)
+					(name "PGND3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 0 -22.86 0)
+					(length 7.62)
+					(name "PGND4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 0 -20.32 0)
+					(length 7.62)
+					(name "PGND3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "58"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 0 -25.4 0)
+					(length 7.62)
+					(name "PGND4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "59"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "PCM_Transistor_MOSFET_AKL:STD20NF06"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "STD20NF06"
+				(at 5.08 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "PCM_Package_TO_SOT_SMD_AKL:TO-252-2"
+				(at 5.08 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.tme.eu/Document/4f937d3af99f37ff5cb9c979db3cf0f0/STD20NF06T4.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "TO-252 N-MOSFET enchancement mode transistor, 60V, 24A, 60W, Alternate KiCAD Library"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "enchancement mosfet nmosfet n-mosfet nmos n-mos emos emosfet STD20NF06"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "STD20NF06_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 -1.27) (xy -2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 2.54 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.1778)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "STD20NF06_1_1"
+				(pin input line
+					(at -3.81 -1.27 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 182.88 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9688c094-e7c9-49ac-bc91-0ee90c68051c")
+	)
+	(wire
+		(pts
+			(xy 166.37 54.61) (xy 168.91 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f657637-dd94-48fe-972c-53299ecbd465")
+	)
+	(wire
+		(pts
+			(xy 196.85 62.23) (xy 166.37 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1df985eb-c7ad-455c-97a8-f7d5531fb705")
+	)
+	(wire
+		(pts
+			(xy 182.88 60.96) (xy 182.88 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1eedfdf1-aee9-446c-b231-37fe57647dbe")
+	)
+	(wire
+		(pts
+			(xy 172.72 60.96) (xy 175.26 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20bd8afa-e60a-404e-9baf-5da096eea214")
+	)
+	(wire
+		(pts
+			(xy 166.37 62.23) (xy 166.37 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ff2677e-b40d-47f8-ba2c-4036de98ccfd")
+	)
+	(wire
+		(pts
+			(xy 179.07 54.61) (xy 182.88 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a363c01-57f0-4b29-ab22-8e0fd9070753")
+	)
+	(wire
+		(pts
+			(xy 182.88 68.58) (xy 182.88 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a1a9fd4-ecd1-4ccb-8ad9-f59f8f43433a")
+	)
+	(wire
+		(pts
+			(xy 175.26 60.96) (xy 175.26 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cb8255d-b622-4d65-93f3-f45ef510d4e9")
+	)
+	(wire
+		(pts
+			(xy 175.26 59.69) (xy 196.85 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d94dadf-f408-4f8a-86a2-4e39daaedb7d")
+	)
+	(wire
+		(pts
+			(xy 182.88 54.61) (xy 196.85 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed909887-c280-445b-92fe-6e6acb67ec3c")
+	)
+	(wire
+		(pts
+			(xy 196.85 114.3) (xy 182.88 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5085835-8a2a-46fa-8cb3-d1577aaea554")
+	)
+	(symbol
+		(lib_id "L9779WD-SPI-F:L9779WD-SPI")
+		(at 196.85 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2f83a4ae-ddcb-46ac-86ac-75e1eaab94ec")
+		(property "Reference" "U56"
+			(at 224.79 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "L9779WD-SPI"
+			(at 224.79 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "HIQUAD-64_STM"
+			(at 196.85 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/l9779wd-spi.pdf"
+			(at 196.85 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 196.85 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "39"
+			(uuid "f7c7eff9-d8cf-48ea-9170-8abf1cc5b925")
+		)
+		(pin "48"
+			(uuid "357e0d86-c4d5-4632-befe-2af8e4b9167b")
+		)
+		(pin "37"
+			(uuid "a9108483-fc9d-4ff6-ae9e-74c006197c4f")
+		)
+		(pin "36"
+			(uuid "9b8448d4-5055-4d27-a9d1-adfefedb7983")
+		)
+		(pin "35"
+			(uuid "14d4f0c9-5e6b-4339-a1a7-7c3253de046b")
+		)
+		(pin "34"
+			(uuid "d304b824-f4e0-4da1-93df-1708a3c202c0")
+		)
+		(pin "33"
+			(uuid "47ffc831-9505-42e3-88ac-fc495a97193d")
+		)
+		(pin "47"
+			(uuid "d217dd02-1841-4c78-bdc4-0d603927a85b")
+		)
+		(pin "11"
+			(uuid "466f2722-ebb7-43f3-9be4-62dbcb809d1a")
+		)
+		(pin "49"
+			(uuid "4383a150-1854-43cd-ab04-d1f38d8f30cf")
+		)
+		(pin "51"
+			(uuid "e25e9e78-48fd-477a-9e97-ae36d0a42c92")
+		)
+		(pin "7"
+			(uuid "83aae3bf-8f22-42e4-a8f8-80e06cb5ccb7")
+		)
+		(pin "6"
+			(uuid "fa91de70-274a-4638-a674-b0b879d782b4")
+		)
+		(pin "42"
+			(uuid "25d40a2b-c04b-4c41-9eec-24b71acebccd")
+		)
+		(pin "41"
+			(uuid "4071bd35-4fd3-4e87-b698-9b8a8eb31506")
+		)
+		(pin "EPAD"
+			(uuid "d04b96bd-4ab4-470f-9a97-1d9bde03d287")
+		)
+		(pin "45"
+			(uuid "b72d77a5-48d1-406b-bb3f-7f0ce97e949a")
+		)
+		(pin "38"
+			(uuid "6c74a831-24b1-4962-8be2-1cfe8d685d9b")
+		)
+		(pin "43"
+			(uuid "1fc36022-84cc-4de8-ae34-09a5bc4b527f")
+		)
+		(pin "52"
+			(uuid "d6e71dcc-90f5-4374-8906-5968432cd1a7")
+		)
+		(pin "22"
+			(uuid "f6023b2a-119b-443d-984e-e9a01fc9a727")
+		)
+		(pin "62"
+			(uuid "6661acb9-f735-4bbd-b453-3ed13b54bd7f")
+		)
+		(pin "63"
+			(uuid "aec43d29-ea2b-4a4e-8e56-2b8bcaf2aae8")
+		)
+		(pin "64"
+			(uuid "7e26c237-9a7f-4d98-b922-f0d61a8a9d24")
+		)
+		(pin "46"
+			(uuid "fcdbdc97-123e-4bcd-8ac3-888fe6c42bc7")
+		)
+		(pin "23"
+			(uuid "805cc233-b50e-4c5c-9994-4069d8278187")
+		)
+		(pin "8"
+			(uuid "c8f79f9c-d23f-4142-b04f-33b03282d292")
+		)
+		(pin "60"
+			(uuid "17101348-4e60-4907-8f9f-1e26dd173f24")
+		)
+		(pin "61"
+			(uuid "a21fd112-6a33-4437-a741-81b307ae664d")
+		)
+		(pin "25"
+			(uuid "d3293349-89f1-43da-9a40-06d25463dd0c")
+		)
+		(pin "28"
+			(uuid "ce7297fd-1600-4d89-8410-bc6c6b35d158")
+		)
+		(pin "57"
+			(uuid "b44758e7-3964-4364-bd79-7fdb24acafe8")
+		)
+		(pin "56"
+			(uuid "924cb44c-b334-4155-9486-0dfe1bf92e0b")
+		)
+		(pin "29"
+			(uuid "e2b2e21b-8304-4fab-9ad2-7c726a80ff49")
+		)
+		(pin "30"
+			(uuid "fe5d96fe-175c-42d4-92d5-ced74a4c1ee5")
+		)
+		(pin "31"
+			(uuid "d0ced7f7-4527-4201-a5a4-63664f97725a")
+		)
+		(pin "54"
+			(uuid "ead879af-b074-47d0-95e1-f5a194d9a29e")
+		)
+		(pin "24"
+			(uuid "25af2104-fb74-4226-8e5b-f493ca574656")
+		)
+		(pin "32"
+			(uuid "8d388491-8c08-4b16-87a8-82bcc9bb9d2b")
+		)
+		(pin "55"
+			(uuid "9e888346-ee05-4250-920c-ce8d3e705980")
+		)
+		(pin "40"
+			(uuid "c8591ad1-bda9-4f02-a31f-ba26a554f1b3")
+		)
+		(pin "13"
+			(uuid "528702ba-45fb-4c6f-84ad-3dede149c5cd")
+		)
+		(pin "16"
+			(uuid "7b854b43-0176-4640-8bf7-57df31e8cfc5")
+		)
+		(pin "17"
+			(uuid "15ad5fbc-66ca-4cab-adb7-c9fc48f1d404")
+		)
+		(pin "20"
+			(uuid "8c7b7276-0f73-4208-ab99-2d00f483b6d2")
+		)
+		(pin "5"
+			(uuid "b0cee2af-db1e-4a28-8bde-e90ad78fac9a")
+		)
+		(pin "9"
+			(uuid "6d3119e7-a7c2-4dc2-9b73-f3267ab3ded0")
+		)
+		(pin "10"
+			(uuid "78a692b3-9fcd-44d6-93f0-a4a4ed8f3d89")
+		)
+		(pin "4"
+			(uuid "af43aa30-9177-497b-9e70-ac047e98ced7")
+		)
+		(pin "12"
+			(uuid "691da87f-c2c6-4be2-869d-db605919cb65")
+		)
+		(pin "2"
+			(uuid "6afb855a-f579-4eda-8686-865487c2f40a")
+		)
+		(pin "3"
+			(uuid "14c9409a-5b73-4993-8777-aca27d5a4149")
+		)
+		(pin "21"
+			(uuid "6f2714f4-4244-46db-ba3a-39ef53746556")
+		)
+		(pin "26"
+			(uuid "54b2989d-3f4e-4ead-af5f-f1538735a953")
+		)
+		(pin "58"
+			(uuid "d0faa128-5cb9-4453-a4db-08bcea1b59ac")
+		)
+		(pin "27"
+			(uuid "66439057-ea51-48f7-8e54-cc0c58119bcd")
+		)
+		(pin "59"
+			(uuid "c346cb15-e07a-4772-8c80-c24d31806ff3")
+		)
+		(pin "15"
+			(uuid "98fe2721-ee87-4b82-bdc0-94052260fad6")
+		)
+		(pin "14"
+			(uuid "83343c90-44e1-4a13-9b42-27f9f3a9c4b5")
+		)
+		(pin "44"
+			(uuid "540782fe-ac6b-44c5-b406-2d53e8c25ff3")
+		)
+		(pin "1"
+			(uuid "fcc86e8f-c6fb-4651-88cd-91d01e389658")
+		)
+		(pin "53"
+			(uuid "a77ac307-892e-4bb2-bafb-0b3928942692")
+		)
+		(pin "50"
+			(uuid "dcad6bbd-6048-4dc9-bd1b-c1b16ea8747e")
+		)
+		(pin "19"
+			(uuid "8fa99b13-f2ed-4b65-8667-5bcbc751e48a")
+		)
+		(pin "18"
+			(uuid "de25fa3f-f613-4c35-82f2-52b22dcc73f7")
+		)
+		(instances
+			(project "l9779wd-spi"
+				(path "/5863fe39-1673-45f6-9944-6685d51d87b5"
+					(reference "U56")
+					(unit 1)
+				)
+			)
+			(project ""
+				(path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/c36ea827-795f-4bf9-a134-98e0d2d2efe7/de3a9c16-5d2b-45b7-8fbc-12845a2597d0/d26a88f5-80d9-416c-a167-0b99636ac0a1"
+					(reference "U56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 182.88 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c19964e5-20a3-4b6d-a817-179269ca218f")
+		(property "Reference" "C114"
+			(at 186.69 63.4999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 186.69 66.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 183.8452 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 182.88 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b29973f9-cf61-4cdb-8de7-04d6b218d214")
+		)
+		(pin "2"
+			(uuid "a299ff7b-7bb9-43ca-a91b-f06fdf9cc229")
+		)
+		(instances
+			(project "l9779wd-spi"
+				(path "/5863fe39-1673-45f6-9944-6685d51d87b5"
+					(reference "C114")
+					(unit 1)
+				)
+			)
+			(project ""
+				(path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/c36ea827-795f-4bf9-a134-98e0d2d2efe7/de3a9c16-5d2b-45b7-8fbc-12845a2597d0/d26a88f5-80d9-416c-a167-0b99636ac0a1"
+					(reference "C114")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "L9779WD-SPI-F:L9779WD-SPI")
+		(at 196.85 52.07 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c8b87cca-157b-4e93-8404-d80053d36985")
+		(property "Reference" "U55"
+			(at 231.14 63.4999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "L9779WD-SPI"
+			(at 231.14 66.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HIQUAD-64_STM"
+			(at 196.85 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/l9779wd-spi.pdf"
+			(at 196.85 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 196.85 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "39"
+			(uuid "f7c7eff9-d8cf-48ea-9170-8abf1cc5b926")
+		)
+		(pin "48"
+			(uuid "357e0d86-c4d5-4632-befe-2af8e4b9167c")
+		)
+		(pin "37"
+			(uuid "a9108483-fc9d-4ff6-ae9e-74c006197c50")
+		)
+		(pin "36"
+			(uuid "9b8448d4-5055-4d27-a9d1-adfefedb7984")
+		)
+		(pin "35"
+			(uuid "14d4f0c9-5e6b-4339-a1a7-7c3253de046c")
+		)
+		(pin "34"
+			(uuid "d304b824-f4e0-4da1-93df-1708a3c202c1")
+		)
+		(pin "33"
+			(uuid "47ffc831-9505-42e3-88ac-fc495a97193e")
+		)
+		(pin "47"
+			(uuid "d217dd02-1841-4c78-bdc4-0d603927a85c")
+		)
+		(pin "11"
+			(uuid "466f2722-ebb7-43f3-9be4-62dbcb809d1b")
+		)
+		(pin "49"
+			(uuid "4383a150-1854-43cd-ab04-d1f38d8f30d0")
+		)
+		(pin "51"
+			(uuid "e25e9e78-48fd-477a-9e97-ae36d0a42c93")
+		)
+		(pin "7"
+			(uuid "83aae3bf-8f22-42e4-a8f8-80e06cb5ccb8")
+		)
+		(pin "6"
+			(uuid "fa91de70-274a-4638-a674-b0b879d782b5")
+		)
+		(pin "42"
+			(uuid "25d40a2b-c04b-4c41-9eec-24b71acebcce")
+		)
+		(pin "41"
+			(uuid "4071bd35-4fd3-4e87-b698-9b8a8eb31507")
+		)
+		(pin "EPAD"
+			(uuid "d04b96bd-4ab4-470f-9a97-1d9bde03d288")
+		)
+		(pin "45"
+			(uuid "b72d77a5-48d1-406b-bb3f-7f0ce97e949b")
+		)
+		(pin "38"
+			(uuid "6c74a831-24b1-4962-8be2-1cfe8d685d9c")
+		)
+		(pin "43"
+			(uuid "1fc36022-84cc-4de8-ae34-09a5bc4b5280")
+		)
+		(pin "52"
+			(uuid "d6e71dcc-90f5-4374-8906-5968432cd1a8")
+		)
+		(pin "22"
+			(uuid "f6023b2a-119b-443d-984e-e9a01fc9a728")
+		)
+		(pin "62"
+			(uuid "6661acb9-f735-4bbd-b453-3ed13b54bd80")
+		)
+		(pin "63"
+			(uuid "aec43d29-ea2b-4a4e-8e56-2b8bcaf2aae9")
+		)
+		(pin "64"
+			(uuid "7e26c237-9a7f-4d98-b922-f0d61a8a9d25")
+		)
+		(pin "46"
+			(uuid "fcdbdc97-123e-4bcd-8ac3-888fe6c42bc8")
+		)
+		(pin "23"
+			(uuid "805cc233-b50e-4c5c-9994-4069d8278188")
+		)
+		(pin "8"
+			(uuid "c8f79f9c-d23f-4142-b04f-33b03282d293")
+		)
+		(pin "60"
+			(uuid "17101348-4e60-4907-8f9f-1e26dd173f25")
+		)
+		(pin "61"
+			(uuid "a21fd112-6a33-4437-a741-81b307ae664e")
+		)
+		(pin "25"
+			(uuid "d3293349-89f1-43da-9a40-06d25463dd0d")
+		)
+		(pin "28"
+			(uuid "ce7297fd-1600-4d89-8410-bc6c6b35d159")
+		)
+		(pin "57"
+			(uuid "b44758e7-3964-4364-bd79-7fdb24acafe9")
+		)
+		(pin "56"
+			(uuid "924cb44c-b334-4155-9486-0dfe1bf92e0c")
+		)
+		(pin "29"
+			(uuid "e2b2e21b-8304-4fab-9ad2-7c726a80ff4a")
+		)
+		(pin "30"
+			(uuid "fe5d96fe-175c-42d4-92d5-ced74a4c1ee6")
+		)
+		(pin "31"
+			(uuid "d0ced7f7-4527-4201-a5a4-63664f97725b")
+		)
+		(pin "54"
+			(uuid "ead879af-b074-47d0-95e1-f5a194d9a29f")
+		)
+		(pin "24"
+			(uuid "25af2104-fb74-4226-8e5b-f493ca574657")
+		)
+		(pin "32"
+			(uuid "8d388491-8c08-4b16-87a8-82bcc9bb9d2c")
+		)
+		(pin "55"
+			(uuid "9e888346-ee05-4250-920c-ce8d3e705981")
+		)
+		(pin "40"
+			(uuid "c8591ad1-bda9-4f02-a31f-ba26a554f1b4")
+		)
+		(pin "13"
+			(uuid "528702ba-45fb-4c6f-84ad-3dede149c5ce")
+		)
+		(pin "16"
+			(uuid "7b854b43-0176-4640-8bf7-57df31e8cfc6")
+		)
+		(pin "17"
+			(uuid "15ad5fbc-66ca-4cab-adb7-c9fc48f1d405")
+		)
+		(pin "20"
+			(uuid "8c7b7276-0f73-4208-ab99-2d00f483b6d3")
+		)
+		(pin "5"
+			(uuid "b0cee2af-db1e-4a28-8bde-e90ad78fac9b")
+		)
+		(pin "9"
+			(uuid "6d3119e7-a7c2-4dc2-9b73-f3267ab3ded1")
+		)
+		(pin "10"
+			(uuid "78a692b3-9fcd-44d6-93f0-a4a4ed8f3d8a")
+		)
+		(pin "4"
+			(uuid "af43aa30-9177-497b-9e70-ac047e98ced8")
+		)
+		(pin "12"
+			(uuid "691da87f-c2c6-4be2-869d-db605919cb66")
+		)
+		(pin "2"
+			(uuid "6afb855a-f579-4eda-8686-865487c2f40b")
+		)
+		(pin "3"
+			(uuid "14c9409a-5b73-4993-8777-aca27d5a414a")
+		)
+		(pin "21"
+			(uuid "6f2714f4-4244-46db-ba3a-39ef53746557")
+		)
+		(pin "26"
+			(uuid "54b2989d-3f4e-4ead-af5f-f1538735a954")
+		)
+		(pin "58"
+			(uuid "d0faa128-5cb9-4453-a4db-08bcea1b59ad")
+		)
+		(pin "27"
+			(uuid "66439057-ea51-48f7-8e54-cc0c58119bce")
+		)
+		(pin "59"
+			(uuid "c346cb15-e07a-4772-8c80-c24d31806ff4")
+		)
+		(pin "15"
+			(uuid "98fe2721-ee87-4b82-bdc0-94052260fad7")
+		)
+		(pin "14"
+			(uuid "83343c90-44e1-4a13-9b42-27f9f3a9c4b6")
+		)
+		(pin "44"
+			(uuid "540782fe-ac6b-44c5-b406-2d53e8c25ff4")
+		)
+		(pin "1"
+			(uuid "fcc86e8f-c6fb-4651-88cd-91d01e389659")
+		)
+		(pin "53"
+			(uuid "a77ac307-892e-4bb2-bafb-0b3928942693")
+		)
+		(pin "50"
+			(uuid "dcad6bbd-6048-4dc9-bd1b-c1b16ea8747f")
+		)
+		(pin "19"
+			(uuid "8fa99b13-f2ed-4b65-8667-5bcbc751e48b")
+		)
+		(pin "18"
+			(uuid "de25fa3f-f613-4c35-82f2-52b22dcc73f8")
+		)
+		(instances
+			(project "l9779wd-spi"
+				(path "/5863fe39-1673-45f6-9944-6685d51d87b5"
+					(reference "U55")
+					(unit 2)
+				)
+			)
+			(project ""
+				(path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/c36ea827-795f-4bf9-a134-98e0d2d2efe7/de3a9c16-5d2b-45b7-8fbc-12845a2597d0/d26a88f5-80d9-416c-a167-0b99636ac0a1"
+					(reference "U55")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_Transistor_MOSFET_AKL:STD20NF06")
+		(at 173.99 57.15 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eb0ebede-ecb4-41d2-bab3-3287a7720524")
+		(property "Reference" "Q1"
+			(at 173.99 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "STD20NF06"
+			(at 173.99 48.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_Package_TO_SOT_SMD_AKL:TO-252-2"
+			(at 176.53 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.tme.eu/Document/4f937d3af99f37ff5cb9c979db3cf0f0/STD20NF06T4.pdf"
+			(at 173.99 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TO-252 N-MOSFET enchancement mode transistor, 60V, 24A, 60W, Alternate KiCAD Library"
+			(at 173.99 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "400984db-5949-4b44-b587-5fd83f7f03fc")
+		)
+		(pin "2"
+			(uuid "efe30edc-39a8-4722-97a8-5a8988c238d8")
+		)
+		(pin "1"
+			(uuid "d1499bf0-d6bf-4e70-a4b4-bdd6e781871a")
+		)
+		(instances
+			(project "l9779wd-spi"
+				(path "/5863fe39-1673-45f6-9944-6685d51d87b5"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+			(project ""
+				(path "/da96cc1d-20c0-47ba-9881-2a73783a20fb/c36ea827-795f-4bf9-a134-98e0d2d2efe7/de3a9c16-5d2b-45b7-8fbc-12845a2597d0/d26a88f5-80d9-416c-a167-0b99636ac0a1"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
